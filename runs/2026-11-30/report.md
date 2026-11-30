@@ -74,7 +74,12 @@ Both are one-person studios, so I kept both drafts.
   - Email only in code or metadata: Whiskey Leatherworks, Anvil Customs, New York Stoneware.
   - Owner not named: Kleybird, Gordian Key Forge, J W Bensinger, OL'Lady Leatherworks.
   - Outside the US: Frosty Fly (Toronto) and Popov Leather.
-- **Coffee, soap, spice and honey batch:** that research agent had not reported back when this report was written, so none of its brands were used.
+- **Coffee, soap, spice and honey batch (came back after the drafts were made, so none were drafted; not yet re-verified by this run):**
+  - Burman Coffee Traders: owner Jon Burman, jon@burmancoffee.com. Five near-identical 3 lb bundle cards show their contents cut off, with no comparison.
+  - Beekind: co-owner Doug Vincent, doug@beekind.com. That address is published only for beekeeping questions, and the site uses a marketing agency. Two homepage tiles lead to 404 pages.
+  - Savor Blends: contact form only (Lisa Spencer). The events page lists only past dates.
+  - Paul's Bees: skipped as a weak fit (mainly a local bee-removal business).
+  - Re-check these before using any of them on a later day.
 
 ## Send plan
 
