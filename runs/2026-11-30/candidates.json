@@ -1,0 +1,112 @@
+{
+ "date": "2026-11-30",
+ "prospects": [
+  {
+   "brand": "Clay Born Pottery & Textiles",
+   "domain": "claybornpottery.com",
+   "category": "pottery/textiles",
+   "owner": "Nancy Rasch Salamon",
+   "why_now": "Homepage: '- SAVE THE DATE - I'll be participating in the 2027 Chester County Studio Tour May 16 & 17, 2026'; broken 'email me directly' mailto in wholesale note (https://claybornpottery.com/)",
+   "offer_fit": "A",
+   "tool_idea": "Table-set builder: design + napkins/runner/placemats/towels with live preview and gift-set total",
+   "ad_angle": "Potter of 40+ years turns hand-painted designs into table linens",
+   "contact_pages": [
+    "https://claybornpottery.com/contact/"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "Harold Kaplan Pottery",
+   "domain": "haroldkaplanpottery.com",
+   "category": "pottery",
+   "owner": "Harold Kaplan",
+   "why_now": "Homepage: 'Eight-week course ... starting January 7th ... There is one seat open' (likely 2021); /contact newsletter block: 'needs a storage option' (https://www.haroldkaplanpottery.com/)",
+   "offer_fit": "A",
+   "tool_idea": "Dinner-set / registry builder (site says registry is 'pretty low-tech right now')",
+   "ad_angle": "Vermont potter, 30+ years at Burlington and Stowe markets",
+   "contact_pages": [
+    "https://www.haroldkaplanpottery.com/contact"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "Bridger Forge",
+   "domain": "bridgerforgeblades.com",
+   "category": "handmade knives",
+   "owner": "Colton Bridger Arias",
+   "why_now": "Homepage: 'Wind River Bowie $0.00'; newsletter block 'This newsletter signup form needs a storage option'; 3 of 4 featured blades sold out during sale ending Dec 1 (https://www.bridgerforgeblades.com/)",
+   "offer_fit": "C",
+   "tool_idea": "Custom-blade builder (style, steel, handle, sheath -> price + lead time) plus waitlist on sold-out pieces",
+   "ad_angle": "Youngest 2x Forged in Fire champion forging a blade start to finish",
+   "contact_pages": [
+    "https://www.bridgerforgeblades.com/"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "Custom-knifemaker.com (John H. Davis)",
+   "domain": "custom-knifemaker.com",
+   "category": "handmade Damascus knives",
+   "owner": "John H. Davis",
+   "why_now": "'Add a footnote if this applies to your business' shown twice; /up-coming-shows still lists Aug 22-23 and Nov 20-21 2026 shows as upcoming (https://custom-knifemaker.com/available-knives)",
+   "offer_fit": "A",
+   "tool_idea": "Available-knives picker with filters + custom-design quote configurator (no cart today)",
+   "ad_angle": "Damascus pattern etch reveal; Blade Magazine feature",
+   "contact_pages": [
+    "https://custom-knifemaker.com/contact-us"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "Oyster Bamboo Fly Rods",
+   "domain": "oysterbamboo.com",
+   "category": "bamboo fly rods & reels",
+   "owner": "Shannen Oyster",
+   "why_now": "62 reels over 6 pages, sort-only; four near-duplicate Hardy 1912 Perfect listings; intro says 'Hardy, Abel, and Seigler Fly Rods in stock' (https://oysterbamboo.com/collections/fly-fishing-reels-for-oyster-bamboo-fly-rods)",
+   "offer_fit": "C",
+   "tool_idea": "Rod-and-reel pairing matcher -> compatible reel + line, whole outfit to cart",
+   "ad_angle": "Bill splitting bamboo / engraving in the Blue Ridge shop; heirloom gift",
+   "contact_pages": [
+    "https://oysterbamboo.com/pages/faq"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "RiverRat Yarn",
+   "domain": "riverratyarn.com",
+   "category": "hand-dyed yarn",
+   "why_now": "verified (riverratarts@gmail.com on homepage, owner Stacey Rivera); held as backup: daily cap of 5 reached",
+   "offer_fit": "C",
+   "status": "skipped"
+  },
+  {
+   "brand": "BackYardHive",
+   "domain": "backyardhive.com",
+   "category": "beekeeping",
+   "why_now": "form_only (owner Corwin Bell); typo 'Beekeeeping' in page title, 3 hive lines without comparison",
+   "offer_fit": "C",
+   "status": "skipped"
+  },
+  {
+   "brand": "Blum Tool Co.",
+   "domain": "blumtool.com",
+   "category": "woodworking tools",
+   "why_now": "form_only (Gary Blum); company address blumtoolco@walnutel.net not attributed to owner; 4 Bench Horse benches with no comparison",
+   "offer_fit": "A",
+   "status": "skipped"
+  },
+  {
+   "brand": "KJ Pottery",
+   "domain": "kjpottery.com",
+   "category": "pottery",
+   "why_now": "form_only (Kelsey Johnson); weak problem, agency-built site; low priority",
+   "offer_fit": "A",
+   "status": "skipped"
+  }
+ ],
+ "queries": [
+  "handmade leather / knife / fly-fishing / woodworking founder shops",
+  "small coffee roaster / soap / spice / honey founder shops",
+  "indie yarn dyer / pottery studio / puzzle maker / beekeeping supply shops"
+ ]
+}

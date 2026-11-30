@@ -1,0 +1,41 @@
+[
+  {
+    "brand": "Clay Born Pottery & Textiles",
+    "to": "nancy@claybornpottery.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Harold Kaplan Pottery",
+    "to": "fiddlefingers@yahoo.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "address domain yahoo.com differs from brand domain haroldkaplanpottery.com: confirm it is the brand's own"
+    ]
+  },
+  {
+    "brand": "Bridger Forge",
+    "to": "bridgerarms9@gmail.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "address domain gmail.com differs from brand domain bridgerforgeblades.com: confirm it is the brand's own"
+    ]
+  },
+  {
+    "brand": "Custom-knifemaker.com (John H. Davis)",
+    "to": "johndavis@custom-knifemaker.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Oyster Bamboo Fly Rods",
+    "to": "shannen@oysterbamboo.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  }
+]
