@@ -1,0 +1,34 @@
+[
+  {
+    "brand": "Three Trees Workshop",
+    "to": "cynthia@threetreesworkshop.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Compton Woodcraft",
+    "to": "comptonwoodcraft@gmail.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "address domain gmail.com differs from brand domain comptonwoodcraft.com: confirm it is the brand's own"
+    ]
+  },
+  {
+    "brand": "BullMoose Softgoods",
+    "to": "hello@bullmoosesoftgoods.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Rambler Bags",
+    "to": "ramblerbikebags@gmail.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "address domain gmail.com differs from brand domain ramblerbags.com: confirm it is the brand's own"
+    ]
+  }
+]
