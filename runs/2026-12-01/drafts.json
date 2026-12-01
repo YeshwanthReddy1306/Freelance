@@ -14,7 +14,8 @@
     "problem_url": "https://www.threetreesworkshop.com/shop/chess",
     "offer_fit": "C",
     "tool_idea": "Chess gift set builder: pick pieces (standard/premium), engraving, then auto-matched box/cover/extra queens with size compatibility and in-stock check",
-    "ad_angle": "Heirloom walnut/maple chess set, engraved for a wedding or holiday gift, made by a husband-and-wife shop in Missouri"
+    "ad_angle": "Heirloom walnut/maple chess set, engraved for a wedding or holiday gift, made by a husband-and-wife shop in Missouri",
+    "gmail_draft_id": "r2992820522121816132"
   },
   {
     "brand": "Compton Woodcraft",
@@ -31,7 +32,8 @@
     "problem_url": "https://www.comptonwoodcraft.com/shop",
     "offer_fit": "A",
     "tool_idea": "Custom-order request builder: pick piece type, woods, size and engraving, see a price range, and send a pre-filled request",
-    "ad_angle": "One-of-a-kind epoxy lazy susans and cribbage boards from a Boise market maker, custom orders open"
+    "ad_angle": "One-of-a-kind epoxy lazy susans and cribbage boards from a Boise market maker, custom orders open",
+    "gmail_draft_id": "r-7811552542455152441"
   },
   {
     "brand": "BullMoose Softgoods",
@@ -48,7 +50,8 @@
     "problem_url": "https://bullmoosesoftgoods.com/products/weekender",
     "offer_fit": "C",
     "tool_idea": "Bag finder: compare the 7 hip/sling bags (L.T.F.P, Mini Sling, Triangle Sling, Sling Thing, BFP Townie, BFP Woodsy, B.O.F.P) by size and use, plus frame-bag size/extras price builder",
-    "ad_angle": "One-man Boston bag shop: custom-color frame bags and fanny packs, hooks on colorways and 'bagmaker to the stars and frequent liars' humour"
+    "ad_angle": "One-man Boston bag shop: custom-color frame bags and fanny packs, hooks on colorways and 'bagmaker to the stars and frequent liars' humour",
+    "gmail_draft_id": "r-4747211302546974537"
   },
   {
     "brand": "Rambler Bags",
@@ -65,6 +68,25 @@
     "problem_url": "https://www.ramblerbags.com/in-stock",
     "offer_fit": "A",
     "tool_idea": "Modular system configurator: pick a base bag, add map pouch / webbing net / harness / hip pouch, see compatibility and a notify-me for sold-out drops",
-    "ad_angle": "Vintage-inspired modular touring bags with railroad-button details, made by one person in Pennsylvania"
+    "ad_angle": "Vintage-inspired modular touring bags with railroad-button details, made by one person in Pennsylvania",
+    "gmail_draft_id": "r6432833257495455888"
+  },
+  {
+    "brand": "Holy City Woods",
+    "domain": "holycitywoods.com",
+    "owner": "Jen and Brett",
+    "owner_first": "Jen and Brett",
+    "to": "holycitywoods@gmail.com",
+    "subject": "The in-stock boards link on your FAQ page",
+    "pitch": "I was reading your FAQ and noticed the answer about where to buy says in-stock boards will be \"here\", but that link opens a page-not-found message for me. With no shop item in the menu either, someone ready to order a board may not find where to look, though I may be missing a page you've moved. Who looks after the website for you? Happy to send a quick screenshot of what I'm seeing.",
+    "source_url": "https://www.holycitywoods.com/our-story",
+    "source_quote": "Footer link text on every page: \"holycitywoods@gmail.com\" (mailto:holycitywoods@gmail.com). Our Story page: \"If you have questions about purchasing or would like more information please email us anytime! ... Jen & Brett\"",
+    "instagram": "https://www.instagram.com/holycitywoods/",
+    "linkedin": "",
+    "problem_url": "https://www.holycitywoods.com/faq",
+    "offer_fit": "A",
+    "tool_idea": "Custom board builder: pick size, wood combo, end vs edge grain, juice groove and engraving, see a live price range and lead time (8-12 weeks), then send a pre-filled order request.",
+    "ad_angle": "Anniversary/wedding gift: 'He built her a board for their 5th anniversary' origin story with a 25%-to-charity hook.",
+    "gmail_draft_id": "r6080246297172227425"
   }
 ]

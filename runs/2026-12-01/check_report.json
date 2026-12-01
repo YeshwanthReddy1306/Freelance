@@ -30,5 +30,14 @@
     "warnings": [
       "address domain gmail.com differs from brand domain ramblerbags.com: confirm it is the brand's own"
     ]
+  },
+  {
+    "brand": "Holy City Woods",
+    "to": "holycitywoods@gmail.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "address domain gmail.com differs from brand domain holycitywoods.com: confirm it is the brand's own"
+    ]
   }
 ]

@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-01",
+  "queries": [
+    "family maple syrup farm shop online owner about us",
+    "small batch heirloom seed company founder family owned seeds shop",
+    "handmade cutting board shop about us woodworker family business",
+    "small carbon steel skillet maker hand forged USA blacksmith shop",
+    "\"maple syrup\" sugarhouse shop \"email us at\" owner family farm Vermont OR New York OR Wisconsin OR Michigan",
+    "small hot sauce company founder \"email me\" handcrafted hot sauce shop",
+    "heirloom seed shop owner @gmail.com seeds catalog small farm",
+    "handmade end grain butcher block cutting boards small shop founder contact email Shopify",
+    "tiny family seed company heirloom tomato seeds online shop run by couple homestead",
+    "small batch jam company farm kitchen preserves shop online founder story US",
+    "hand spun carbon steel pan maker small workshop USA founder story",
+    "small maple syrup producer Wisconsin OR Michigan OR New Hampshire order online family sugarbush website",
+    "sugarhouse maple syrup order online shipping family owned small farm CT/ME/OH/PA",
+    "small batch hot sauce maker farm grown peppers family business ships nationwide our story founders couple",
+    "handmade bikepacking frame bags small shop founder email",
+    "handcrafted dog collars leashes family business shop \"about us\" owner",
+    "handmade wooden dice tray maker small shop USA",
+    "handmade cedar birdhouses bird feeders small family shop USA online store",
+    "custom handmade longbow maker bowyer shop USA order",
+    "handcrafted wooden chess boards woodworker small shop USA",
+    "handmade leather dog collars small shop \"made by\" owner Shopify USA \"email me\"",
+    "handcrafted wooden game table board game table small woodworking shop family owned order",
+    "traditional recurve bow maker family shop \"our story\" bows for sale website",
+    "handmade bird feeders birdhouses woodworker \"about me\" shop USA website cedar feeder owner",
+    "bikepacking bag maker one-person shop handmade USA \"frame bag\" order site -etsy 2026",
+    "handmade cribbage boards woodworker shop online family Michigan OR Wisconsin OR Minnesota \"our story\"",
+    "handmade rope dog leashes small business \"hi, I'm\" maker shop USA"
+  ],
+  "prospects": [
+    {
+      "brand": "Holy City Woods",
+      "domain": "holycitywoods.com",
+      "owner": "Brett and Jen (Holy City Woods founders; Brett is the craftsman, Jen handles sales)",
+      "owner_first": "Jen",
+      "to": "holycitywoods@gmail.com",
+      "source_url": "https://www.holycitywoods.com/our-story (mailto in footer); address shown as text on https://www.holycitywoods.com/contact via mailto link",
+      "source_quote": "Footer link text on every page: \"holycitywoods@gmail.com\" (mailto:holycitywoods@gmail.com). Our Story page: \"If you have questions about purchasing or would like more information please email us anytime! ... Jen & Brett\"",
+      "category": "Handmade end-grain cutting boards (made to order), Gloucester, VA",
+      "hero_product": "Custom end-grain hardwood cutting boards (e.g. Calhoun board)",
+      "problem_url": "https://www.holycitywoods.com/faq",
+      "problem_seen_exact": "FAQ: \"Q: Where can I purchase your work? A: You can purchase directly from us! If we have in stock boards available, they will be here, or you can email us to place a custom order\" -- the word \"here\" links to https://www.holycitywoods.com/shop-online, which returns HTTP 404 and renders \"We couldn't find the page you were looking for.\" The top menu only shows OUR STORY / GALLERY / CARE & MAINTENANCE / CART 0; the cart says \"You have nothing in your shopping cart. CONTINUE SHOPPING\" and Continue Shopping goes back to the homepage. The gallery is 80+ photos with no sizes or prices.",
+      "why_it_matters": "A shopper who wants to buy a board has no shop page to reach. The FAQ link that should show in-stock boards goes to a 404, so every sale depends on the shopper writing an email first.",
+      "offer_fit": "A",
+      "tool_idea": "Custom board builder: pick size, wood combo, end vs edge grain, juice groove and engraving, see a live price range and lead time (8-12 weeks), then send a pre-filled order request.",
+      "ad_angle": "Anniversary/wedding gift: 'He built her a board for their 5th anniversary' origin story with a 25%-to-charity hook.",
+      "instagram": "https://www.instagram.com/holycitywoods/",
+      "linkedin": "",
+      "notes": "Squarespace. The address is a shared business Gmail, but it is the only address on the site and the owners sign the page 'Jen & Brett'. The Instagram feed embedded on the homepage shows old posts; date not flagged."
+    },
+    {
+      "brand": "3 Generations Jam",
+      "domain": "3generationsjam.com",
+      "owner": "Becca (owner; co-founded with her mother Jan in 2012)",
+      "owner_first": "Becca",
+      "to": "Becca@3generationsjam.com",
+      "source_url": "https://www.3generationsjam.com/about-us",
+      "source_quote": "\"Now Becca runs the business, with the help of one employee\" ... footer: \"3 Generations Jam Mail: 1004 Commercial Ave, Box 1109, Anacortes, WA 98221 Becca@3generationsjam.com 360-708-2332 Text/voice\"",
+      "category": "Small-batch artisan jams and syrups, Anacortes, WA",
+      "hero_product": "Jams in 6.5 oz / 12 oz, from $12.59 (Heavenly Fig, Marionberry, Tayberry, etc.); fruit syrups $16.79",
+      "problem_url": "https://www.3generationsjam.com/shop",
+      "problem_seen_exact": "Top banner: \"Save when you buy your jam in multiples of 3! At 3 Generations, 3 jars of Jam saves you 5%! Use coupon code 3JARS at checkout.\" The shop lists about 36 near-identical tiles (30 jams all \"from $12.59\", \"Select Size 6.5 oz 12 oz\", plus 6 syrups at $16.79), with no 3-jar set, sampler or gift box product. The \"Holiday specialties\" category (https://www.3generationsjam.com/shop/holiday-specialties) shows a single item: \"Cranberry Raspberry Jam from $12.59\".",
+      "why_it_matters": "In December gift season the main promotion (buy 3) needs a hidden coupon code and the shopper has to pick 3 of 30 same-price jars without guidance. There is no ready-made gift trio and the holiday category has only one jar.",
+      "offer_fit": "C",
+      "tool_idea": "'Build your 3-jar gift box' picker: choose by taste (classic / spicy / seedless / jam for cheese), live 3-jar total with the 5% applied automatically, and a gift note.",
+      "ad_angle": "Mother-daughter-granddaughter story: '3 generations, 3 jars' gift box for the holidays, with jam-for-cheese-board pairing hooks.",
+      "instagram": "",
+      "linkedin": "",
+      "notes": "Squarespace. No Instagram link was found in the rendered nav or footer."
+    },
+    {
+      "brand": "Red Hen Cannery",
+      "domain": "redhencannery.com",
+      "owner": "Maureen Foley (named 'owner of Red Hen Cannery' on the site's Press page; footer copyright reads 'Maureen Claffey')",
+      "owner_first": "Maureen",
+      "to": "redhencannery@gmail.com",
+      "source_url": "https://www.redhencannery.com/",
+      "source_quote": "\"For questions or to get the most recent information about flavors, store locations or farmers markets, please send an e-mail to redhencannery [at] gmail.com. Jam on it!\" (plus a mailto:redhencannery@gmail.com icon link). Press page: \"Interview and profile of Maureen Foley, owner of Red Hen Cannery\"",
+      "category": "Small-batch jam and marmalade (farm fruit), Carpinteria, CA",
+      "hero_product": "Award-winning Heirloom Tomato & Spice Jam; Irish Whiskey & Orange Marmalade",
+      "problem_url": "https://www.redhencannery.com/",
+      "problem_seen_exact": "Homepage: \"Order a jar of the award-winning marmalades online here or buy it in person here.\" The second \"here\" links to http://www.redhencannery.com/locations--events.html, which returns HTTP 404 and renders \"404 Error - Page Not Found\". Also, the SHOP and BUY JAM & MARMALADE links open https://red-hen-cannery.square.site/, which in a rendered browser (screenshot) shows only the logo, an 'Our Story' paragraph and the footer, with no jars or prices to add to the cart.",
+      "why_it_matters": "Both routes from the award callouts to buying, online or in person, end in a dead end, so a shopper who arrives from the Good Food Award / Dalemain mentions cannot buy.",
+      "offer_fit": "A",
+      "tool_idea": "Seasonal flavour finder: the 'Flavors & Pricing' list (year-round / summer / fall / winter / spring) becomes an in-season picker with a 2-jar price ($19) bundle and a market pickup or ship choice.",
+      "ad_angle": "'Fruit as poetry': award-winning tomato jam on a cheese board, with seasonal-drop hooks.",
+      "instagram": "",
+      "linkedin": "",
+      "notes": "Weebly site with a Square Online shop. The business may be semi-dormant: the newest press entry is 2017 and wholesale is paused. The empty Square shop could be intentional, so the 404 link is the safer item to lead with. Uses a business Gmail; the Instagram handle @redhencannery is mentioned in text and the footer icon on the Square site is not a verified link on the main domain."
+    },
+    {
+      "brand": "Abercrombie Hot Peppers",
+      "domain": "abercrombiehotpeppers.com",
+      "owner": "Jason Abercrombie (founder)",
+      "owner_first": "Jason",
+      "to": "abercrombiehotpeppers@gmail.com",
+      "source_url": "https://abercrombiehotpeppers.com/pages/contact-us",
+      "source_quote": "\"Questions? Send us a direct message at our Facebook page: https://www.facebook.com/AbercrombieHotPeppers Email: abercrombiehotpeppers@gmail.com Phone: 865-548-0967\"; About page: \"My name is Jason Abercrombie. I founded Abercrombie Hot Peppers...\"",
+      "category": "Small-batch hot sauce and pepper products from home-grown peppers, Kingston, TN",
+      "hero_product": "Hot sauces at $8 (Blueberry Scorpion, Hangry Hummingbird, Verde); Aji Pepper Jelly",
+      "problem_url": "https://abercrombiehotpeppers.com/",
+      "problem_seen_exact": "Homepage FEATURED PRODUCT: \"Aji Pepper jelly Regular price $10.00 SOLD OUT ... SOLD OUT\". On https://abercrombiehotpeppers.com/collections/all (10 products) the following show SOLD OUT: Aji Pepper jelly, Hot dry rub, Hot Pepper Powder, Peach Habanero Hot Sauce, Pepper plants (page 2), so 5 of 10 products are unavailable.",
+      "why_it_matters": "The first thing a visitor is asked to buy is unavailable, and half the catalogue is sold out going into gift season, so in-stock sauces are not what the homepage puts forward.",
+      "offer_fit": "C",
+      "tool_idea": "Heat-level sauce sampler builder: pick 3 in-stock sauces by heat and flavour (fruit / verde / mustard), with a gift-box total and sold-out items hidden or offered for back-in-stock notification.",
+      "ad_angle": "Biology-teacher-turned-pepper-grower: PhD plant scientist grows rare aji and scorpion peppers in Tennessee; sauce-reveal hooks.",
+      "instagram": "https://www.instagram.com/abercrombiehotpeppers/",
+      "linkedin": "",
+      "notes": "Shopify. The Facebook page is linked too (https://www.facebook.com/AbercrombieHotPeppers/shop/)."
+    },
+    {
+      "brand": "Three Trees Workshop",
+      "domain": "threetreesworkshop.com",
+      "owner": "Cynthia Epp (co-owner with husband Nathan Epp)",
+      "owner_first": "Cynthia",
+      "to": "Cynthia@ThreeTreesWorkshop.com",
+      "source_url": "https://www.threetreesworkshop.com/contact",
+      "source_quote": "Email: Cynthia@ThreeTreesWorkshop.com   |  Phone: (660) 864-4238",
+      "owner_quote": "Our Story page: \"Cynthia Epp ... And I'm the one you'll reach when you call or email.\" Husband-and-wife team in Warrensburg, Missouri.",
+      "category": "Handmade chess / cribbage / board-game woodworker",
+      "hero_product": "Chess Set with Choice of Pieces (from $255)",
+      "problem_url": "https://www.threetreesworkshop.com/shop/chess",
+      "problem_seen_exact": "Chess Set page says: \"We offer a handmade padded cover to protect your chess board and a solid wood box for storing your chess pieces. Choose regular size.\" But the Chess collection and the box page show: \"Box for Chess Pieces from $160.00 Select Size Regular (3.25\" king) (Sold Out) Tournament (4\" king)\" and \"Protective Cover for Chess Board from $48.00 Select Size Regular Tournament (Sold Out)\". Also: \"Premium pieces: ... the king is 3\" tall\" with no statement of which box size fits them.",
+      "why_it_matters": "The only chess set tells shoppers to add the Regular box, but the Regular box is sold out and the only box offered is Tournament size; a gift buyer can't tell whether that fits, and the matched set can't be completed.",
+      "offer_fit": "C",
+      "tool_idea": "Chess gift set builder: pick pieces (standard/premium), engraving, then auto-matched box/cover/extra queens with size compatibility and in-stock check",
+      "ad_angle": "Heirloom walnut/maple chess set, engraved for a wedding or holiday gift, made by a husband-and-wife shop in Missouri",
+      "instagram": "http://instagram.com/threetreesworkshop",
+      "linkedin": ""
+    },
+    {
+      "brand": "Compton Woodcraft",
+      "domain": "comptonwoodcraft.com",
+      "owner": "Danielle (surname not shown on site)",
+      "owner_first": "Danielle",
+      "to": "comptonwoodcraft@gmail.com",
+      "source_url": "https://www.comptonwoodcraft.com/contact-us",
+      "source_quote": "mailto:comptonwoodcraft@gmail.com (the 'Contact me' / 'Email us about an order' links on every page); site-wide banner signed \"Thank you Danielle\"; About page: \"I started Compton Woodcraft ... Now I work full-time in the shop\"",
+      "category": "Handmade wooden cribbage/chess boards, lazy susans, cutting boards (Boise, Idaho)",
+      "hero_product": "Epoxy / walnut lazy susans ($125-$170), cribbage board ($85)",
+      "problem_url": "https://www.comptonwoodcraft.com/shop",
+      "problem_seen_exact": "Shop filter bar lists 14 categories, but 7 return \"No results found / No results match your search. Try removing a few filters.\": Mountain Scapes, Segmented Wood Bowls, Cutting Boards, Serving Trays, Lathe Work, Cheese Boards, Bread Boards. The 'Cutting Boards' category is empty even though 'End Grain Chaos Cutting Board $175.00 Sold Out' appears under All.",
+      "why_it_matters": "Half the category links on the shop lead to empty pages, so a visitor clicking Cutting Boards or Cheese Boards thinks she doesn't make them, even though she takes custom orders.",
+      "offer_fit": "A",
+      "tool_idea": "Custom-order request builder: pick piece type, woods, size and engraving, see a price range, and send a pre-filled request",
+      "ad_angle": "One-of-a-kind epoxy lazy susans and cribbage boards from a Boise market maker, custom orders open",
+      "instagram": "https://www.instagram.com/comptonwoodcraft",
+      "linkedin": "",
+      "note": "Address is a business gmail on a solo-maker site (not a generic role inbox). About page also says markets run \"every Saturday through December 17th\" (Dec 17 2026 is a Thursday) but that date issue was NOT used as the problem."
+    },
+    {
+      "brand": "BullMoose Softgoods",
+      "domain": "bullmoosesoftgoods.com",
+      "owner": "Wes Holland",
+      "owner_first": "Wes",
+      "to": "hello@bullmoosesoftgoods.com",
+      "source_url": "https://bullmoosesoftgoods.com/pages/contact",
+      "source_quote": "Wes Holland  If you have any questions or concerns feel free to reach out! BullMoose Softgoods is a one man operation so please allow 2-3 days for a response.  hello@bullmoosesoftgoods.com",
+      "category": "Handmade bike bags / frame bags (Somerville, MA)",
+      "hero_product": "Custom frame bags ($250-$325) and BFP hip packs",
+      "problem_url": "https://bullmoosesoftgoods.com/products/weekender",
+      "problem_seen_exact": "Weekender page lists only \"Small - 5.5\" x 4\" x 2\" / Medium - 8\" x 5\" x 3\" / Large - 11\" x 7\" x 2\"\", then the Size dropdown offers \"Small / Medium / Large / Bundle\"; selecting Bundle changes price to $40.00 (Small $10, Medium $15, Large $20) but nothing on the page says what the Bundle contains.",
+      "why_it_matters": "The bundle is presumably all three sizes at a discount, but the shopper has to guess; unexplained bundles usually get skipped.",
+      "offer_fit": "C",
+      "tool_idea": "Bag finder: compare the 7 hip/sling bags (L.T.F.P, Mini Sling, Triangle Sling, Sling Thing, BFP Townie, BFP Woodsy, B.O.F.P) by size and use, plus frame-bag size/extras price builder",
+      "ad_angle": "One-man Boston bag shop: custom-color frame bags and fanny packs, hooks on colorways and 'bagmaker to the stars and frequent liars' humour",
+      "instagram": "http://instagram.com/bullmoose_sg",
+      "linkedin": "",
+      "note": "hello@ is not on the GENERIC_BAD list and is shown directly under the owner's name on a one-man-operation contact page."
+    },
+    {
+      "brand": "Rambler Bags",
+      "domain": "ramblerbags.com",
+      "owner": "Kuba (surname not shown on site)",
+      "owner_first": "Kuba",
+      "to": "ramblerbikebags@gmail.com",
+      "source_url": "https://www.ramblerbags.com/",
+      "source_quote": "\"Made in a one-human shop in NEPA ... my name is Kuba (not pictured) and I design and produce all the bags here\"; contact link mailto:ramblerbikebags@gmail.com on every page",
+      "category": "Handmade cyclo-touring / bikepacking bags (Scranton, PA)",
+      "hero_product": "Longflaps touring bags ($265-$277)",
+      "problem_url": "https://www.ramblerbags.com/in-stock",
+      "problem_seen_exact": "Page header: \"all items on this page are ready to ship or close to it\" \u2014 yet 8 of 22 items on it show \"Sold out\", including both main bags: \"PREORDER NOS Silver Plated New York Central Railroad Button Longflaps and Randos from $277.00 Sold out\" and \"Weekender Longflaps $265.00 Sold out\" (also FW23 BAGS, Simple Pouch, Back/Swords/Skull Patch, Fancy Pouch).",
+      "why_it_matters": "The 'shop' nav link lands on this page, so a visitor looking for the flagship bags sees them sold out with no waitlist or next-drop date next to them.",
+      "offer_fit": "A",
+      "tool_idea": "Modular system configurator: pick a base bag, add map pouch / webbing net / harness / hip pouch, see compatibility and a notify-me for sold-out drops",
+      "ad_angle": "Vintage-inspired modular touring bags with railroad-button details, made by one person in Pennsylvania",
+      "instagram": "https://www.instagram.com/rambler.bags/",
+      "linkedin": "",
+      "note": "Homepage link 'More Rambler Bags history (under construction)' returns HTTP 404 and materials page says 'Photos here are out of date' \u2014 owner already labels these, so not used as the problem."
+    }
+  ],
+  "skipped": [
+    {
+      "brand": "Piedmont Provisions",
+      "domain": "piedmontprovisions.com",
+      "reason": "heather@ (founder Heather Russell) is verified, but the footer says 'Website by Allison Skinner Web Design & Development', so the site is agency/designer-run (excluded). Hold as a possible later candidate."
+    },
+    {
+      "brand": "Sand Hill Preservation Center",
+      "domain": "sandhillpreservation.com",
+      "reason": "Mail-order only by choice ('WHAT WE CANNOT DO: Take orders via the internet'). Says it is 'not set up as a true business' and asks people not to expect email replies. Not a fit."
+    },
+    {
+      "brand": "Feral Heart Farm",
+      "domain": "feralheartfarm.com",
+      "reason": "Local CSA/produce farm with no online shop (feralheartfarm@gmail.com)."
+    },
+    {
+      "brand": "Goodrich's Maple Farm",
+      "domain": "goodrichmaplefarm.com",
+      "reason": "Only a generic farm Gmail with no named owner; larger operation (tubing installation, bus tours, 800 number)."
+    },
+    {
+      "brand": "Bragg Farm",
+      "domain": "braggfarm.com",
+      "reason": "Only a generic AOL farm address; established 8-generation gift-shop business; no named owner inbox."
+    },
+    {
+      "brand": "Split Acres Farm",
+      "domain": "splitacresfarm.com",
+      "reason": "No named owner on the site; no online checkout ('Contact us directly at any time to see what we have in stock')."
+    },
+    {
+      "brand": "Morse Farm Maple Sugarworks",
+      "domain": "morsefarm.com",
+      "reason": "Generic role inboxes only (maple@, maplespeak@). Larger established business. Its /contact path renders template text 'example@your.domain, contact@your.domain', but there is no owner route."
+    },
+    {
+      "brand": "Blanc Creatives",
+      "domain": "blanccreatives.com",
+      "reason": "Generic hello@/office@ only. Small team, possibly mid-size. The rendered pages show 'YOU@EXAMPLE.COM' placeholder text."
+    },
+    {
+      "brand": "Emily G's",
+      "domain": "emilygs.com",
+      "reason": "jennifer@ is not shown as the owner's; brand has grown to wholesale scale."
+    },
+    {
+      "brand": "V Smiley Preserves",
+      "domain": "vsmileypreserves.com",
+      "reason": "office@ only (generic)."
+    },
+    {
+      "brand": "Finding Home Farms",
+      "domain": "findinghomefarms.com",
+      "reason": "hello@ only. Wholesale/KeHE distribution, so larger."
+    },
+    {
+      "brand": "Runamok Maple",
+      "domain": "runamokmaple.com",
+      "reason": "info@ only. Mid-size brand."
+    },
+    {
+      "brand": "Sow True Seed / Victory Seeds / Siskiyou Seeds / Two Seeds in a Pod / Life Root Farm",
+      "domain": "various",
+      "reason": "Generic info@/contact@ inboxes only."
+    },
+    {
+      "brand": "Big Red's Hot Sauce / Hot Winter / Polaris Forge / Stargazer Cast Iron / Marquette Castings / Rugged Jack's / Nebraska Knoll",
+      "domain": "various",
+      "reason": "Generic info@/support@/orders@ inboxes only."
+    },
+    {
+      "brand": "Sow Right Seeds, Living Seed Co, Pinetree, Linwood Handcrafted, Sand Creek Wood Shop, Lockhart Ironworks, Butter Pat, Borough Furnace, 3 Nail Ironware, Northwest Skillet, Blu Skillet, Copper State Forge, Fuller's Sugarhouse, Lost Nation Maple, INNA Jam, Linneweber's, Andor Peppers, Springs Fireplace, Regina's Farm Kitchen, Underwood Gardens, Wyckoff Family Maple",
+      "domain": "various",
+      "reason": "No owner email visible in rendered home/contact/about pages (form-only or support@ only). Not researched further."
+    },
+    {
+      "brand": "Rockgeist",
+      "domain": "rockgeist.com",
+      "reason": "Only a shared shop inbox (bikepack@rockgeist.com), crew-run workshop, no owner-named address"
+    },
+    {
+      "brand": "Bold Lead Designs",
+      "domain": "boldleaddesigns.com",
+      "reason": "Site says 'Bold Lead Designs LLC is closed for business'"
+    },
+    {
+      "brand": "Alpine Luddites",
+      "domain": "alpineluddites.com",
+      "reason": "Owner not named anywhere in rendered site text (address is jc@); 24+ month build waitlist so low need"
+    },
+    {
+      "brand": "WhipperWil Archery",
+      "domain": "yeoman-darr.squarespace.com",
+      "reason": "No online store/cart, Squarespace subdomain only; 'email me' hotmail address ambiguous between Bill and Neil Darr"
+    },
+    {
+      "brand": "Buckhorn Bags",
+      "domain": "buckhornbags.com",
+      "reason": "form_only (contact form, no email); owners Stefan & Cayti Blair named on About page"
+    },
+    {
+      "brand": "Popov Leather",
+      "domain": "popovleather.com",
+      "reason": "Canadian, 18 staff, 100k orders: too large and non-US"
+    },
+    {
+      "brand": "The Birdhouse Chick",
+      "domain": "thebirdhousechick.com",
+      "reason": "Curated retailer, not a maker; no owner named"
+    },
+    {
+      "brand": "Woody's Bird Feeders / Fat Robin",
+      "domain": "fatrobin.squarespace.com",
+      "reason": "Retailer page about a supplier; only generic email@fatrobin.com"
+    },
+    {
+      "brand": "Winter Woodworks",
+      "domain": "winterwoodworks.com",
+      "reason": "Domain is a Miami cabinetmaker, not the Wisconsin bird-feeder maker; WI site not found/reachable"
+    },
+    {
+      "brand": "Big Fish Woodworks",
+      "domain": "bigfishwoodworks.com",
+      "reason": "Only sales@ published"
+    },
+    {
+      "brand": "Kawa Designs",
+      "domain": "kawadesign.us",
+      "reason": "Site is a blog hub; store page failed to load"
+    },
+    {
+      "brand": "Silverwood Wood Designs",
+      "domain": "silverwoodwooddesigns.com",
+      "reason": "No owner name or email visible on homepage; not pursued"
+    },
+    {
+      "brand": "Rogue Panda Designs",
+      "domain": "roguepandadesigns.com",
+      "reason": "Site returned 502 via proxy; also described as one of the largest US frame-bag makers"
+    },
+    {
+      "brand": "Bags by Bird",
+      "domain": "bagsbybird.com",
+      "reason": "Site returned 502 via proxy, not verified"
+    },
+    {
+      "brand": "Beeswax Needle Works",
+      "domain": "beeswaxneedleworks.com",
+      "reason": "Site returned 502 via proxy, not verified"
+    },
+    {
+      "brand": "Auburn Leathercrafters",
+      "domain": "auburnleathercrafters.com",
+      "reason": "Site returned 502 via proxy, not verified"
+    }
+  ]
+}
