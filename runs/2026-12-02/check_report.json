@@ -1,0 +1,32 @@
+[
+  {
+    "brand": "RiverRat Yarn",
+    "to": "riverratarts@gmail.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "address domain gmail.com differs from brand domain riverratyarn.com: confirm it is the brand's own"
+    ]
+  },
+  {
+    "brand": "Burman Coffee Traders",
+    "to": "jon@burmancoffee.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "F. D. Kretchman Rod Co.",
+    "to": "fred@kretchmanflyrods.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "South Creek Ltd.",
+    "to": "mike@southcreekltd.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  }
+]
