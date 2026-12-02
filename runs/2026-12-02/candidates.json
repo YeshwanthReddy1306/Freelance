@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-02",
+ "prospects": [
+  {
+   "brand": "RiverRat Yarn",
+   "domain": "riverratyarn.com",
+   "status": "drafted"
+  },
+  {
+   "brand": "Burman Coffee Traders",
+   "domain": "burmancoffee.com",
+   "status": "drafted"
+  },
+  {
+   "brand": "F. D. Kretchman Rod Co.",
+   "domain": "kretchmanflyrods.com",
+   "status": "drafted"
+  },
+  {
+   "brand": "South Creek Ltd.",
+   "domain": "southcreekltd.com",
+   "status": "drafted"
+  },
+  {
+   "brand": "Scriptorium Pens",
+   "domain": "scriptoriumpens.com",
+   "status": "drafted"
+  },
+  {
+   "brand": "Dave Norling Fine Cane Rods",
+   "domain": "davenorling.com",
+   "status": "verified_backup",
+   "note": "weak problem (11 tapers, no guidance); hold"
+  },
+  {
+   "brand": "H Sauce KC",
+   "domain": "hsaucekc.com",
+   "status": "verified_backup",
+   "note": "minor typo \"Flave Awards\"; duo set $8 under free-ship line; not re-verified by main run"
+  },
+  {
+   "brand": "Andor Peppers",
+   "domain": "andorpeppers.com",
+   "status": "no_contact_found",
+   "note": "strong problems but no email; form broken"
+  },
+  {
+   "brand": "Nerd Wood Designs",
+   "domain": "nerdwoodpdx.com",
+   "status": "no_contact_found",
+   "note": "owner not named"
+  },
+  {
+   "brand": "Lucky Cat Soap Co.",
+   "domain": "luckycatsoap.com",
+   "status": "no_contact_found",
+   "note": "hello@ only"
+  },
+  {
+   "brand": "Finding Home Farms",
+   "domain": "",
+   "status": "no_contact_found",
+   "note": "hello@ or form only"
+  },
+  {
+   "brand": "Butler Family Maple",
+   "domain": "butlermaple.com",
+   "status": "form_only",
+   "note": ""
+  },
+  {
+   "brand": "Hyperkitten Tool Co.",
+   "domain": "hyperkitten.com",
+   "status": "no_contact_found",
+   "note": "owner not named on site"
+  },
+  {
+   "brand": "Black Cap Hot Sauce",
+   "domain": "blackcaphotsauce.com",
+   "status": "skipped",
+   "note": "no visible problem"
+  },
+  {
+   "brand": "Tea Maineia",
+   "domain": "",
+   "status": "skipped",
+   "note": "closing end of 2026"
+  },
+  {
+   "brand": "ArtfulTea",
+   "domain": "",
+   "status": "form_only",
+   "note": ""
+  }
+ ],
+ "queries": [
+  "handmade leather goods / fountain pens / loose-leaf tea / hot sauce / board-game accessories (batch A)",
+  "soap / candles / maple / woodworking tools / fly-fishing makers (batch B)"
+ ]
+}
