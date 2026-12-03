@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-03",
+ "queries": [
+  "small batch maple syrup farm online shop family owned gift boxes",
+  "letterpress stationery studio owner shop holiday cards handmade small business",
+  "handmade leather belts wallets workshop founder shop about small US maker",
+  "small batch jam preserves company online store founder gift sets",
+  "handmade wooden toys workshop family business online shop USA",
+  "small batch bitters cocktail syrup company founder shop sampler set",
+  "small batch hot sauce company founder online store variety pack",
+  "handmade soap goat milk sampler family farm Shopify",
+  "independent spice blend company founder small batch gift set",
+  "end grain cutting board one-man workshop",
+  "email me directly at handmade pottery shop",
+  "small batch candle company founder Vermont/Maine/Oregon",
+  "woodturner pens bowls shop contact me",
+  "family owned toffee fudge candy company gift boxes",
+  "farmstead creamery cheese gift box family farm",
+  "handmade dog collars leashes small business"
+ ],
+ "prospects": [
+  {
+   "brand": "Small Batch Jam Co",
+   "domain": "smallbatchjamco.com",
+   "category": "jams & preserves",
+   "hero_product": "135+ jam flavors, Jam of the Month Club",
+   "why_now": "Menu link Sample Packs leads to 'No products found in this collection' in gifting season; gift box sold out (https://smallbatchjamco.com/collections/sample-packs)",
+   "offer_fit": "A",
+   "tool_idea": "Build-your-own 3/6-jar gift box picker from in-stock flavors (sweet/savory/spicy filters), live box total",
+   "ad_angle": "Raven-label jam born from a 50 lb box of blackberries; flavor-roulette hooks",
+   "contact_pages": [
+    "https://smallbatchjamco.com/pages/about-us"
+   ],
+   "result": "drafted"
+  },
+  {
+   "brand": "Seawicks Candle Company",
+   "domain": "seawicks.com",
+   "category": "candles",
+   "hero_product": "Classic Seawicks 9 oz jar / 6 oz tin",
+   "why_now": "~40 scents x 2 sizes on shopseawicks.com and no sampler or pick-a-set option found",
+   "offer_fit": "A",
+   "tool_idea": "Scent-memory quiz -> 3-tin Maine sampler builder with gift note",
+   "ad_angle": "Boothbay Harbor shop + 'memories in a jar' coastal hooks",
+   "contact_pages": [
+    "https://www.seawicks.com/"
+   ],
+   "result": "drafted"
+  },
+  {
+   "brand": "Crude Bitters and Sodas",
+   "domain": "crudebitters.com",
+   "category": "cocktail bitters & shrubs",
+   "hero_product": "Bitters Sample Set (5 x 1/2 oz)",
+   "why_now": "Shop filter Shrubs/Invoice/Tshirt categories all empty while About page sells shrub concentrates (https://www.crudebitters.com/shop)",
+   "offer_fit": "C",
+   "tool_idea": "Cocktail-to-bitters matcher -> bottle(s) + sample set to cart",
+   "ad_angle": "Two-person NC bitters shop, 'cocktails with or without suspenders'",
+   "contact_pages": [
+    "https://www.crudebitters.com/shop",
+    "https://www.crudebitters.com/about-awards"
+   ],
+   "result": "drafted"
+  },
+  {
+   "brand": "Baxley's Chocolates",
+   "domain": "baxleyschocolates.com",
+   "category": "chocolates",
+   "hero_product": "Sugar Plums, truffles, butter cremes",
+   "why_now": "Homepage says all items available in milk or dark; Sugar Plums and Cherry Cordials pages say dark only",
+   "offer_fit": "A",
+   "tool_idea": "Custom truffle/assortment box builder with milk/dark per piece",
+   "ad_angle": "Three-generation family chocolate shop; Elf Cookbook sugar plums",
+   "contact_pages": [
+    "https://baxleyschocolates.com/pages/contact"
+   ],
+   "result": "drafted"
+  },
+  {
+   "brand": "Balsam Woods Farm",
+   "domain": "balsamwoodsfarm.com",
+   "result": "skipped: no contact found"
+  },
+  {
+   "brand": "Finding Home Farms",
+   "domain": "findinghomefarms.com",
+   "result": "skipped: hello@ generic only"
+  },
+  {
+   "brand": "Tierra Verde Farms",
+   "domain": "tierraverdefarms.com",
+   "result": "skipped: no email found"
+  },
+  {
+   "brand": "Blake Hill Preserves",
+   "domain": "blakehillpreserves.com",
+   "result": "skipped: info@ only; larger brand"
+  },
+  {
+   "brand": "Traveller Trading Co",
+   "domain": "travellertradingco.com",
+   "result": "skipped: already in ledger as Trav Trading Co"
+  },
+  {
+   "brand": "Dahlia Press",
+   "domain": "dahliapress.com",
+   "result": "skipped: info@/wholesale@ only"
+  },
+  {
+   "brand": "Lionheart Prints",
+   "domain": "lionheartprints.com",
+   "result": "skipped: no email found"
+  },
+  {
+   "brand": "The Wooden Wagon",
+   "domain": "thewoodenwagon.com",
+   "result": "skipped: info@ only"
+  },
+  {
+   "brand": "Curio Spice",
+   "domain": "curiospice.com",
+   "result": "skipped: generic inboxes only"
+  },
+  {
+   "brand": "Little Seed Farm",
+   "domain": "littleseedfarm.com",
+   "result": "skipped: Freshdesk support only"
+  },
+  {
+   "brand": "Mountain Stone Candle",
+   "domain": "mountainstonecandle.com",
+   "result": "skipped: owner not named on site"
+  },
+  {
+   "brand": "My Unique Wooden Toys",
+   "domain": "myuniquewoodentoys.com",
+   "result": "skipped: owners not named on site"
+  },
+  {
+   "brand": "Wildwood Candle Co",
+   "domain": "wildwoodcandleco.com",
+   "result": "skipped: hello@ only"
+  },
+  {
+   "brand": "Ardent Flame Candles",
+   "domain": "ardentflamecandles.com",
+   "result": "skipped: contact@ only"
+  },
+  {
+   "brand": "Brown's English Toffee",
+   "domain": "brownsenglishtoffee.com",
+   "result": "skipped: info@ only"
+  },
+  {
+   "brand": "High Lawn Farm",
+   "domain": "highlawnfarm.com",
+   "result": "skipped: mail@ generic; larger dairy"
+  },
+  {
+   "brand": "American Bench Craft",
+   "domain": "americanbenchcraft.com",
+   "result": "skipped: info@ only"
+  }
+ ]
+}

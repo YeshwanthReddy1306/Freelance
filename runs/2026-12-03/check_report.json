@@ -1,0 +1,32 @@
+[
+  {
+    "brand": "Small Batch Jam Co",
+    "to": "pablo@smallbatchjamco.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Seawicks Candle Company",
+    "to": "cara@seawicks.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Crude Bitters and Sodas",
+    "to": "lindsay@crudebitters.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Baxley's Chocolates",
+    "to": "baxleyschocolates@gmail.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "address domain gmail.com differs from brand domain baxleyschocolates.com: confirm it is the brand's own"
+    ]
+  }
+]
