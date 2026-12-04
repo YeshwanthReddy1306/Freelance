@@ -1,7 +1,7 @@
 brand,domain,email,source_url,status,first_contact,last_update,notes
 Ooni,ooni.com,marketing@ooni.com,,contacted,2026-11-16,2026-11-16,
 BLUETTI,bluetti.com,marketing@bluetti.com,,autoreply,2026-11-16,2026-11-16,ticket 769756
-Breeo,breeo.com,contact@breeo.com,,contacted,2026-11-16,2026-11-30,"11-24 user sent to jonathan@breeo.com and astoltzfus@breeollc.com (subject ""jason w.'s solo stove quote""); 11-25 auto-reply: Jonathan Miller no longer with Breeo, office is contact@breeollc.com"
+Breeo,breeo.com,contact@breeo.com,,contacted,2026-11-16,2026-12-04,"11-24 user sent to jonathan@breeo.com and astoltzfus@breeollc.com (subject ""jason w.'s solo stove quote""); 11-25 auto-reply: Jonathan Miller no longer with Breeo, office is contact@breeollc.com; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
 Fellow,fellowproducts.com,hello@fellowproducts.com,,autoreply,2026-11-16,2026-11-16,ticket 660586
 NOMATIC,nomatic.com,info@nomatic.com,,contacted,2026-11-16,2026-11-30,"2nd touch 11-24 to jon@nomatic.com ""your ads since april 24"" (sent outside pipeline; source of address not recorded); no reply as of 11-30"
 Gozney,gozney.com,enquiries@gozney.com,,autoreply,2026-11-16,2026-11-16,
@@ -20,7 +20,7 @@ Aventon,aventon.com,marketing@aventon.com,,autoreply,2026-11-16,2026-11-16,ambas
 Jackery,jackery.com,marketing@jackery.com,,contacted,2026-11-16,2026-11-16,
 Trak Racer,trakracer.com,sales@trakracer.com,,autoreply,2026-11-16,2026-11-16,tickets 2009700033 and 2009703856
 Lasfit,lasfit.com,cs@lasfit.com,,contacted,2026-11-16,2026-11-16,
-Branch,branchfurniture.com,comms@branchfurniture.com,,contacted,2026-11-16,2026-11-30,"2nd touch 11-24 to greghayes@branchfurniture.com ""branch meta ads"" (sent outside pipeline; source of address not recorded); no reply as of 11-30"
+Branch,branchfurniture.com,comms@branchfurniture.com,,contacted,2026-11-16,2026-12-04,"2nd touch 11-24 to greghayes@branchfurniture.com ""branch meta ads"" (sent outside pipeline; source of address not recorded); no reply as of 11-30; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
 WOLFBOX,wolfbox.com,contact@wolfbox.com,,contacted,2026-11-16,2026-11-16,told a demo exists - deploy before any reply
 UPLIFT Desk,upliftdesk.com,hello@upliftdesk.com,,contacted,2026-11-16,2026-11-16,
 TuxMat,tuxmat.ca,info@tuxmat.ca,,autoreply,2026-11-16,2026-11-16,
@@ -28,19 +28,19 @@ Plunge,plunge.com,,,autoreply,2026-11-16,2026-11-16,ticket 314030
 iKamper,ikamper.com,,,autoreply,2026-11-16,2026-11-16,
 Chemical Guys,chemicalguys.com,mgulrajani@chemicalguys.com,auto-reply 2026-11-11,contacted,2026-11-11,2026-11-11,contact named in auto-reply
 Burrow,burrow.com,,,form_only,,2026-11-19,Havenly Brands - use their Google Form; swagner@havenly.com bounced
-Birdbuddy,mybirdbuddy.com,,,form_only,,2026-11-30,partner form is a reseller form - no fake order quantities; 11-23 user emailed franci@ and kyle@mybirdbuddy.com in one message (2 recipients); no reply
+Birdbuddy,mybirdbuddy.com,,,form_only,,2026-12-04,partner form is a reseller form - no fake order quantities; 11-23 user emailed franci@ and kyle@mybirdbuddy.com in one message (2 recipients); no reply; another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
 MORRFlate,morrflate.com,,,no_contact_found,,2026-11-16,
 Autonomous,autonomous.ai,,,no_contact_found,,2026-11-16,
 HigherDOSE,higherdose.com,,,no_contact_found,,2026-11-16,
 PRx Performance,prxperformance.com,sales@prxperformance.com,found in sent mail 2026-11-19 triage,autoreply,2026-11-17,2026-11-19,autoreply 11-17; PRO Ark garage fit checker
-ROAM Adventure Co,roamadventureco.com,hello@roamadventureco.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-30,"Vagabond tent bundle builder; 2nd touch 11-24 to nick@roamadventureco.com ""lorem ipsum in your rugged case ad"" (sent outside pipeline; source of address not recorded); no reply as of 11-30"
+ROAM Adventure Co,roamadventureco.com,hello@roamadventureco.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-12-04,"Vagabond tent bundle builder; 2nd touch 11-24 to nick@roamadventureco.com ""lorem ipsum in your rugged case ad"" (sent outside pipeline; source of address not recorded); no reply as of 11-30; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
 DECKED,decked.com,media@decked.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-19,Drawer System fitment finder
-Roofnest,roofnest.com,info@roofnest.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-30,"Condor + awning bundle picker; 2nd touch 11-24 to tim@roofnest.com ""your black friday ads"" (sent outside pipeline; source of address not recorded); no reply as of 11-30"
-Kammok,kammok.com,hello@kammok.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-30,"Crosswing rack fit checker; 2nd touch 11-24 to greg@kammok.com ""your 3-second awning ad"" (sent outside pipeline; source of address not recorded); no reply as of 11-30"
-SpotOn,spotonfence.com,support@spotonfence.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-30,"Nova vs Omni fit quiz; 2nd touch 11-24 to paul@spotonfence.com ""ripp's story"" (sent outside pipeline; source of address not recorded); no reply as of 11-30"
+Roofnest,roofnest.com,info@roofnest.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-12-04,"Condor + awning bundle picker; 2nd touch 11-24 to tim@roofnest.com ""your black friday ads"" (sent outside pipeline; source of address not recorded); no reply as of 11-30; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
+Kammok,kammok.com,hello@kammok.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-12-04,"Crosswing rack fit checker; 2nd touch 11-24 to greg@kammok.com ""your 3-second awning ad"" (sent outside pipeline; source of address not recorded); no reply as of 11-30; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
+SpotOn,spotonfence.com,support@spotonfence.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-12-04,"Nova vs Omni fit quiz; 2nd touch 11-24 to paul@spotonfence.com ""ripp's story"" (sent outside pipeline; source of address not recorded); no reply as of 11-30; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
 Floyd,floydhome.com,hello@floydhome.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-19,Sleep System bed builder
 Albany Park,albanypark.com,hello@albanypark.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-19,Kova sectional configurator
-WonderFold,wonderfold.com,hello@wonderfold.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-30,"car seat compatibility finder; 2nd touch 11-24 to sabrina@wonderfold.com ""20% vs 50% off"" (sent outside pipeline; source of address not recorded); no reply as of 11-30"
+WonderFold,wonderfold.com,hello@wonderfold.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-12-04,"car seat compatibility finder; 2nd touch 11-24 to sabrina@wonderfold.com ""20% vs 50% off"" (sent outside pipeline; source of address not recorded); no reply as of 11-30; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
 Newton Baby,newtonbaby.com,info@newtonbaby.com,found in sent mail 2026-11-19 triage,contacted,2026-11-17,2026-11-19,Galileo nursery bundle builder
 Wild One,wildone.com,partnerships@wildone.com,found in sent mail 2026-11-19 triage,contacted,2026-11-18,2026-11-19,Step-In Harness fit finder
 Heybike,heybike.com,marketing@heybike.com,found in sent mail 2026-11-19 triage,contacted,2026-11-18,2026-11-19,Mars 3.0 vs Ranger 3.0 Pro rider match
@@ -103,9 +103,9 @@ Current Backyard,currentbackyard.com,press@currentbackyard.com,found in sent mai
 Mokwheel,mokwheel.com,support@mokwheel.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,
 GhostBed,ghostbed.com,press@ghostbed.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,
 Scovilled,scovilled.com,support@scovilled.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,follow-up 11-23
-Climbing Goat Farms,,climbinggoatfarms@yahoo.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,follow-up 11-23
-Honey Natural Beauty,,honeynaturalbeauty@gmail.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,follow-up 11-23
-Wanda Farms,wandafarms.com,hannah@wandafarms.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,
+Climbing Goat Farms,,climbinggoatfarms@yahoo.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-12-04,follow-up 11-23; another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
+Honey Natural Beauty,,honeynaturalbeauty@gmail.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-12-04,follow-up 11-23; another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
+Wanda Farms,wandafarms.com,hannah@wandafarms.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-12-04,another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
 Leitner Designs,leitnerdesigns.com,support@leitnerdesigns.com,found in sent mail 2026-11-30 triage,contacted,2026-11-22,2026-11-30,
 Sleepypod,sleepypod.com,contact@sleepypod.com,found in sent mail 2026-11-30 triage,contacted,2026-11-22,2026-11-30,
 Pit Barrel Cooker,pitbarrelcooker.com,support@pitbarrelcooker.com,found in sent mail 2026-11-30 triage,contacted,2026-11-22,2026-11-30,
@@ -114,30 +114,64 @@ Tuft + Paw,tuftandpaw.com,purr@tuftandpaw.com,found in sent mail 2026-11-30 tria
 Nest Roots,nestroots.com,support@nestroots.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,India
 Tikitoro,tikitoro.com,care@tikitoro.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,India
 Tagda Raho,tagdaraho.in,support@tagdaraho.in,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,India
-Country Bean,countrybean.in,d2c@countrybean.in,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,"India; follow-up 11-28 ""For Aditi"""
-The Little Farm,thelittlefarm.co.in,operations@thelittlefarm.co.in,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,"India; follow-up 11-28 ""For Niharika"""
+Country Bean,countrybean.in,d2c@countrybean.in,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-12-04,"India; follow-up 11-28 ""For Aditi""; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
+The Little Farm,thelittlefarm.co.in,operations@thelittlefarm.co.in,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-12-04,"India; follow-up 11-28 ""For Niharika""; another touch sent outside pipeline 2026-11-30 (found in Sent 4 Dec); no reply"
 GNTL,gntlskin.com,hello@gntlskin.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,
-Old Ways Tea,oldwaystea.com,mengfei@oldwaystea.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,
-Neighborhood Fiber Co,neighborhoodfiberco.com,karida@neighborhoodfiberco.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,
-Edison Pen,edisonpen.com,brian@edisonpen.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-11-30,
-Marshall's Haute Sauce,marshallshautesauce.com,dirkmarshall@marshallshautesauce.com,found in sent mail 2026-11-30 triage,contacted,2026-11-24,2026-11-30,
+Old Ways Tea,oldwaystea.com,mengfei@oldwaystea.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-12-04,another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
+Neighborhood Fiber Co,neighborhoodfiberco.com,karida@neighborhoodfiberco.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-12-04,another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
+Edison Pen,edisonpen.com,brian@edisonpen.com,found in sent mail 2026-11-30 triage,contacted,2026-11-23,2026-12-04,another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
+Marshall's Haute Sauce,marshallshautesauce.com,dirkmarshall@marshallshautesauce.com,found in sent mail 2026-11-30 triage,contacted,2026-11-24,2026-12-04,another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
 Trav Trading Co,,travtradingco@gmail.com,found in sent mail 2026-11-30 triage,contacted,2026-11-24,2026-11-30,
-LeMaster Family Kitchen,lemasterfamilykitchen.com,sean@lemasterfamilykitchen.com,found in sent mail 2026-11-30 triage,contacted,2026-11-24,2026-11-30,
+LeMaster Family Kitchen,lemasterfamilykitchen.com,sean@lemasterfamilykitchen.com,found in sent mail 2026-11-30 triage,contacted,2026-11-24,2026-12-04,another touch sent outside pipeline 2026-12-02 (found in Sent 4 Dec); no reply
 Red Star Dice,,redstardice@gmail.com,found in sent mail 2026-11-30 triage,contacted,2026-11-25,2026-11-30,Dragon Con note on homepage
 Birch House Candles,,birchhousecandles@gmail.com,found in sent mail 2026-11-30 triage,contacted,2026-11-25,2026-11-30,two Gift Card listings
 Old Pine Candle Co,oldpinecandleco.com,hi@oldpinecandleco.com,found in sent mail 2026-11-30 triage,contacted,2026-11-25,2026-11-30,"zero-price gift tag, sold-out bundle"
 Cozy Leaf,cozyleaf.com,abby@cozyleaf.com,found in sent mail 2026-11-30 triage,contacted,2026-11-25,2026-11-30,Leaf Logic; Teahouse Journal sign-ups
 Real Honest Tallow,,realhonesttallow@gmail.com,found in sent mail 2026-11-30 triage,contacted,2026-11-25,2026-11-30,moisturizer choice on all-products page
-Clay Born Pottery & Textiles,claybornpottery.com,nancy@claybornpottery.com,https://claybornpottery.com/contact/,drafted,,2026-11-30,offer A; Table-set builder: design + napkins/runner/placemats/towels with live preview and gift-set total; problem-first draft r8653877280031423198; owner Nancy Rasch Salamon
-Harold Kaplan Pottery,haroldkaplanpottery.com,fiddlefingers@yahoo.com,https://www.haroldkaplanpottery.com/contact,drafted,,2026-11-30,offer A; Dinner-set / registry builder (site says registry is 'pretty low-tech right now'); problem-first draft r9053894001398569760; owner Harold Kaplan
-Bridger Forge,bridgerforgeblades.com,bridgerarms9@gmail.com,https://www.bridgerforgeblades.com/,drafted,,2026-11-30,"offer C; Custom-blade builder (style, steel, handle, sheath -> price + lead time) plus waitlist on sold-out pieces; problem-first draft r-8382561052533846627; owner Colton Bridger Arias"
-Custom-knifemaker.com (John H. Davis),custom-knifemaker.com,johndavis@custom-knifemaker.com,https://custom-knifemaker.com/contact-us,drafted,,2026-11-30,offer A; Available-knives picker with filters + custom-design quote configurator (no cart today); problem-first draft r-8088868013886265973; owner John H. Davis
-Oyster Bamboo Fly Rods,oysterbamboo.com,shannen@oysterbamboo.com,https://oysterbamboo.com/pages/faq,drafted,,2026-11-30,"offer C; Rod-and-reel pairing matcher -> compatible reel + line, whole outfit to cart; problem-first draft r6875783977658581429; owner Shannen Oyster"
-RiverRat Yarn,riverratyarn.com,riverratarts@gmail.com,https://www.riverratyarn.com/,verified_backup,,2026-11-30,owner Stacey Rivera; 4 clubs all tagged Best Value; typo RiveraRat Yarn; not drafted (cap 5)
+Clay Born Pottery & Textiles,claybornpottery.com,nancy@claybornpottery.com,https://claybornpottery.com/contact/,contacted,2026-11-30,2026-12-04,offer A; Table-set builder: design + napkins/runner/placemats/towels with live preview and gift-set total; problem-first draft r8653877280031423198; owner Nancy Rasch Salamon; sent 30 Nov (found in Sent); no reply as of 4 Dec
+Harold Kaplan Pottery,haroldkaplanpottery.com,fiddlefingers@yahoo.com,https://www.haroldkaplanpottery.com/contact,replied_negative,2026-11-30,2026-12-04,"offer A; Dinner-set / registry builder (site says registry is 'pretty low-tech right now'); problem-first draft r9053894001398569760; owner Harold Kaplan; sent 30 Nov; Harold replied 'You are incorrect, the class is upcoming' (our Jan 7 claim was wrong); apology sent 30 Nov; do not contact"
+Bridger Forge,bridgerforgeblades.com,bridgerarms9@gmail.com,https://www.bridgerforgeblades.com/,replied_closed,2026-11-30,2026-12-04,"offer C; Custom-blade builder (style, steel, handle, sheath -> price + lead time) plus waitlist on sold-out pieces; problem-first draft r-8382561052533846627; owner Colton Bridger Arias; sent 30 Nov; Colton replied (Bowie sold externally; newsletter works); our newsletter flag was a page-source-only artefact; apology + screenshot sent 30 Nov; closed"
+Custom-knifemaker.com (John H. Davis),custom-knifemaker.com,johndavis@custom-knifemaker.com,https://custom-knifemaker.com/contact-us,contacted,2026-11-30,2026-12-04,offer A; Available-knives picker with filters + custom-design quote configurator (no cart today); problem-first draft r-8088868013886265973; owner John H. Davis; sent 30 Nov (found in Sent); no reply as of 4 Dec
+Oyster Bamboo Fly Rods,oysterbamboo.com,shannen@oysterbamboo.com,https://oysterbamboo.com/pages/faq,contacted,2026-11-30,2026-12-04,"offer C; Rod-and-reel pairing matcher -> compatible reel + line, whole outfit to cart; problem-first draft r6875783977658581429; owner Shannen Oyster; sent 30 Nov (found in Sent); no reply as of 4 Dec"
+RiverRat Yarn,riverratyarn.com,riverratarts@gmail.com,https://www.riverratyarn.com/,contacted,2026-12-02,2026-12-04,owner Stacey Rivera; 4 clubs all tagged Best Value; typo RiveraRat Yarn; not drafted (cap 5); backup sent by hand 2 Dec; no reply as of 4 Dec
 BackYardHive,backyardhive.com,,,form_only,,2026-11-30,owner Corwin Bell; contact form https://backyardhive.com/pages/contact-us
 Blum Tool Co.,blumtool.com,,,form_only,,2026-11-30,owner Gary Blum; contact form https://blumtool.com/contact-us/
 KJ Pottery,kjpottery.com,,,form_only,,2026-11-30,owner Kelsey Johnson; weak problem; agency-built
-Burman Coffee Traders,burmancoffee.com,jon@burmancoffee.com,https://burmancoffee.com/customer-service/who-we-are,backup_unverified,,2026-11-30,"Owner Jon Burman; five 3 lb bundle cards with truncated contents, no comparison; address behind Cloudflare email protection - re-verify in browser before drafting"
+Burman Coffee Traders,burmancoffee.com,jon@burmancoffee.com,https://burmancoffee.com/customer-service/who-we-are,contacted,2026-12-02,2026-12-04,"Owner Jon Burman; five 3 lb bundle cards with truncated contents, no comparison; address behind Cloudflare email protection - re-verify in browser before drafting; sent by hand 2 Dec to jon@ (was backup_unverified); no reply as of 4 Dec"
 Beekind,beekind.com,doug@beekind.com,https://beekind.com/contact/,backup_unverified,,2026-11-30,Co-owner Doug Vincent; doug@ published for beekeeping questions only; homepage Pure Honeys and Loose Leaf Teas tiles 404; has marketing agency (Sonoma County Marketing) - lower priority
 Paul's Bees,paulsbees.com,pauls_bees@outlook.com,https://www.paulsbees.com/contact,skipped_weak_fit,,2026-11-30,Local bee-removal business first; no surname; Wix template footer
 Savor Blends,savorblends.com,,https://savorblends.com/contact,form_only,,2026-11-30,Lisa Spencer co-founder; Upcoming Events page lists only past events (May/June 2026)
+Scriptorium Pen Company,scriptoriumpens.com,renee@scriptoriumpens.com,,replied_closed,2026-12-02,2026-12-04,"owner Renee Meeks replied 2 Dec: unwell for months, works slowly, only one pen available; kind reply sent 3 Dec; do not pitch"
+Holme & Hadfield,holmeandhadfield.com,ian@holmeandhadfield.com,found in sent mail 2026-12-04 triage,contacted,2026-12-03,2026-12-04,sent outside pipeline; subject 'your black friday watch box ad'
+Captain Mowatt's,captainmowatts.com,dan@captainmowatts.com,found in sent mail 2026-12-04 triage,contacted,2026-12-02,2026-12-04,sent outside pipeline; 'your ball game ad in december'
+Smoked Meats (mojarro@),smokedmeats.com,mojarro@smokedmeats.com,found in sent mail 2026-12-04 triage,contacted,2026-12-02,2026-12-04,sent outside pipeline; 'your sweet & savory jerky gift'
+Bath Bombs for Kids,bathbombsforkids.com,jessica@bathbombsforkids.com,found in sent mail 2026-12-04 triage,contacted,2026-12-02,2026-12-04,sent outside pipeline; 'your demon hunter box ad'
+Maui Coffee,mauicoffee.com,info@mauicoffee.com,found in sent mail 2026-12-04 triage,contacted,2026-12-02,2026-12-04,sent outside pipeline to generic info@ (rule 2); 'your blackfriday15 ad'
+Kretchman Fly Rods,kretchmanflyrods.com,fred@kretchmanflyrods.com,found in sent mail 2026-12-04 triage,contacted,2026-12-02,2026-12-04,sent outside pipeline; summer workshop dates
+South Creek Ltd,southcreekltd.com,mike@southcreekltd.com,found in sent mail 2026-12-04 triage,contacted,2026-12-02,2026-12-04,sent outside pipeline; two sets of shop hours
+Vyper Industrial,vyperindustrial.com,dayne@vyperindustrial.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; 'vyper's black friday ads'
+Granola with Love,granolawithlove.com,love@granolawithlove.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; 'your holiday gift box'
+Aloha Sunrise Granola,alohasunrisegranola.com,hello@alohasunrisegranola.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; 'your 5-flavor sampler'
+Fabula Coffee,fabulacoffee.com,lars@fabulacoffee.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; 'fabula's spring sale ad'
+"Kaki's (FNA Group, Singapore)",fnagroup.com.sg,pamela@fnagroup.com.sg,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline to two people (pamela@ and christinalim@) in separate emails; outside US
+Compton Woodcraft,comptonwoodcraft,comptonwoodcraft@gmail.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; empty shop categories
+Bull Moose Soft Goods,bullmoosesoftgoods.com,hello@bullmoosesoftgoods.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; Weekender bundle option
+Rambler Bike Bags,ramblerbikebags,ramblerbikebags@gmail.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; sold-out bags on in-stock page
+Holy City Woods,holycitywoods,holycitywoods@gmail.com,found in sent mail 2026-12-04 triage,contacted,2026-12-01,2026-12-04,sent outside pipeline; FAQ in-stock boards link
+Nio Teas,nioteas.com,oliver@nioteas.com,found in sent mail 2026-12-04 triage,contacted,2026-11-30,2026-12-04,sent outside pipeline; typo in matcha ad
+Kona Earth,konaearth.com,joanie@konaearth.com,found in sent mail 2026-12-04 triage,contacted,2026-11-30,2026-12-04,sent outside pipeline; 'your farm-to-cup ad'
+Three Trees Workshop,threetreesworkshop.com,cynthia@threetreesworkshop.com,https://www.threetreesworkshop.com/contact,drafted,,2026-12-04,"offer A; chess set builder (board + standard/premium pieces + matching box/queens/cover, engraving) with live total; problem-first draft r4906032154313451211; owners Cynthia & Nathan"
+Gates Hollow Woodworks,gateshollowwoodworks.com,mike@gateshollowwoodworks.com,https://www.gateshollowwoodworks.com/contact,drafted,,2026-12-04,offer A; one-of-a-kind picker (filter dippers/stoppers/muddlers by wood) + bar gift-set bundler; problem-first draft r-7285852598733994610; owner Mike Gates
+Copperpeace,copperpeace.com,tothepeace@copperpeace.com,https://copperpeace.com/contact,drafted,,2026-12-04,"offer C; Homerun strap comparer (leather x pocket x medallion) feeding the existing guitar quiz; problem-first draft r-5959049488599045751; founder Johnna Lynn; address is the brand's only published one (not generic, not owner-named)"
+Marble Board Games,marbleboardgames.com,,https://www.marbleboardgames.com/about,no_owner_contact,,2026-12-04,owners Dirk & Daryl Olsen; only address stacee@ (person not named on site); Mother's Day bundle still first on homepage in Dec; human may decide
+Wild Cherry Spoon Co.,wildcherryspoon.com,,https://wildcherryspoon.com/pages/contact,form_only,,2026-12-04,"owner Tim McGuire; tim@ only in page code; 1,200+ retailers (wholesale-heavy)"
+Words with Boards,wordswithboards.com,kim@wordswithboards.com,https://wordswithboards.com/pages/about,skipped_no_problem,,2026-12-04,"Kim Strassner & Mike Pararas; kim@ visible; no clear visible problem found; Oprah's list, larger"
+Winter Woodworks,winterwoodworks.com,,,skipped_weak_fit,,2026-12-04,"Miami custom carpentry, not D2C"
+The Vermont Maple Farm,thevermontmaplefarm.com,,,no_contact_found,,2026-12-04,no named owner; info@ / farm gmail only
+Walnut Branch Woodworks,walnutbranchwoodworks.com,,,skipped_weak_fit,,2026-12-04,mainly lumber sales
+Blackcomb Beards,blackcombbeards.com,,,no_contact_found,,2026-12-04,support@ only
+Big Fish Woodworks,bigfishwoodworks.com,,,no_contact_found,,2026-12-04,sales@ only
+Stagger Lee Goods,staggerleegoods.com,,,no_contact_found,,2026-12-04,info@ only
+Hardmill,hardmill.com,,,no_contact_found,,2026-12-04,service@ only
+SparkJump,sparkjump.com,,,no_contact_found,,2026-12-04,hello@ only; no named owner address
+Baldwin Toys,baldwintoys.com,,,no_contact_found,,2026-12-04,owner Kris Kratz; no email on site

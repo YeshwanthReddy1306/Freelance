@@ -1,0 +1,23 @@
+[
+  {
+    "brand": "Three Trees Workshop",
+    "to": "cynthia@threetreesworkshop.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Gates Hollow Woodworks",
+    "to": "mike@gateshollowwoodworks.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Copperpeace",
+    "to": "tothepeace@copperpeace.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  }
+]

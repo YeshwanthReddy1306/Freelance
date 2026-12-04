@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-04",
+ "queries": [
+  "handmade wooden toys small family shop online store founder \"our story\" USA",
+  "small batch maple syrup farm online shop gift sets family owned Vermont",
+  "handmade leather dog collar small business USA shop owner email",
+  "handcrafted wooden chess sets small workshop USA shop",
+  "handmade fishing lures small business shop owner USA Shopify",
+  "Baldwin Toys Kris Kratz Nebraska wooden toys website",
+  "handmade kites small maker shop USA owner",
+  "small family apiary beeswax candles honey shop gift box owner",
+  "handmade guitar straps small leather shop USA owner story",
+  "\"family owned\" wooden cutting boards workshop husband wife",
+  "handmade cribbage boards OR backgammon boards small woodshop USA",
+  "handmade bird feeders cedar small family workshop online store USA",
+  "handmade duck calls custom call maker website",
+  "hand carved wooden spoons small studio shop USA",
+  "handmade leather wallets one person workshop USA",
+  "handmade aprons canvas leather small studio USA",
+  "handmade wooden board games husband and wife shop",
+  "small batch beard oil founder one-man shop USA",
+  "handmade wooden pens pen turner small business website"
+ ],
+ "prospects": [
+  {
+   "brand": "Three Trees Workshop",
+   "domain": "threetreesworkshop.com",
+   "category": "wooden games",
+   "hero_product": "Chess Set with Choice of Pieces",
+   "owner": "Cynthia & Nathan",
+   "why_now": "Chess set page: premium pieces '3\" tall' king vs standard 3.25\" king, while piece box/extra queens only offer Regular (3.25\" king) or Tournament (4\") (https://www.threetreesworkshop.com/shop/p/chess-set)",
+   "offer_fit": "A",
+   "tool_idea": "Chess set builder: board + piece style + matching box/queens/cover + engraving, live total",
+   "ad_angle": "Peace Corps couple builds heirloom boards in Missouri; 5 trees planted per sale",
+   "contact_pages": [
+    "https://www.threetreesworkshop.com/contact"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "Gates Hollow Woodworks",
+   "domain": "gateshollowwoodworks.com",
+   "category": "kitchen/bar woodwork",
+   "hero_product": "Cutting and charcuterie boards",
+   "owner": "Mike Gates",
+   "why_now": "Shop grid: 10 'Honey Dipper', 9 'Bottle Stopper', 10 'Muddler' listings with identical names and prices (https://www.gateshollowwoodworks.com/shop)",
+   "offer_fit": "A",
+   "tool_idea": "One-of-a-kind picker by wood + bar gift-set bundler",
+   "ad_angle": "Recovering engineer turns lockdown hobby into Finger Lakes woodshop",
+   "contact_pages": [
+    "https://www.gateshollowwoodworks.com/contact"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "Copperpeace",
+   "domain": "copperpeace.com",
+   "category": "guitar straps",
+   "hero_product": "Homerun baseball-glove leather strap",
+   "owner": "Johnna Lynn",
+   "why_now": "Five Homerun versions scattered across shop grid (positions 5, 8, 9, 13, 15); 'Homerune' typo on black copper medallion page (https://copperpeace.com/shop)",
+   "offer_fit": "C",
+   "tool_idea": "Strap comparer (leather x pocket x medallion) tied into the existing guitar quiz",
+   "ad_angle": "Strap started in film school in 2006, still handmade in the USA",
+   "contact_pages": [
+    "https://copperpeace.com/contact"
+   ],
+   "status": "drafted"
+  },
+  {
+   "brand": "Marble Board Games",
+   "domain": "marbleboardgames.com",
+   "owner": "Dirk & Daryl Olsen",
+   "status": "no_owner_contact",
+   "why_now": "'Bundle #3' (URL mother-s-day-bundle-3) first on homepage in December"
+  },
+  {
+   "brand": "Wild Cherry Spoon Co.",
+   "domain": "wildcherryspoon.com",
+   "owner": "Tim McGuire",
+   "status": "form_only"
+  },
+  {
+   "brand": "Words with Boards",
+   "domain": "wordswithboards.com",
+   "owner": "Kim Strassner & Mike Pararas",
+   "status": "skipped_no_problem"
+  },
+  {
+   "brand": "Winter Woodworks",
+   "domain": "winterwoodworks.com",
+   "status": "skipped_weak_fit"
+  },
+  {
+   "brand": "The Vermont Maple Farm",
+   "domain": "thevermontmaplefarm.com",
+   "status": "no_contact_found"
+  },
+  {
+   "brand": "Walnut Branch Woodworks",
+   "domain": "walnutbranchwoodworks.com",
+   "status": "skipped_weak_fit"
+  },
+  {
+   "brand": "Blackcomb Beards",
+   "domain": "blackcombbeards.com",
+   "status": "no_contact_found"
+  },
+  {
+   "brand": "Big Fish Woodworks",
+   "domain": "bigfishwoodworks.com",
+   "status": "no_contact_found"
+  },
+  {
+   "brand": "Stagger Lee Goods",
+   "domain": "staggerleegoods.com",
+   "status": "no_contact_found"
+  },
+  {
+   "brand": "Hardmill",
+   "domain": "hardmill.com",
+   "status": "no_contact_found"
+  },
+  {
+   "brand": "SparkJump",
+   "domain": "sparkjump.com",
+   "status": "no_contact_found",
+   "note": "hello@ only"
+  },
+  {
+   "brand": "Baldwin Toys",
+   "domain": "baldwintoys.com",
+   "status": "no_contact_found",
+   "note": "no email on site"
+  }
+ ]
+}
