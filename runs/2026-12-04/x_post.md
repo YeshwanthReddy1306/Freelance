@@ -1,6 +1,6 @@
 # X post, 4 Dec 2026
 
-## Single post (277 characters)
+## Single post (262 characters)
 
 I emailed small shop owners about problems on their sites.
 
