@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-05",
+ "prospects": [
+  {
+   "brand": "Bonsai Tonight Store",
+   "domain": "bonsaitonight.com",
+   "category": "bonsai tools",
+   "hero_product": "Kaneshin tool kits (Basic, Deluxe)",
+   "why_now": "6 'Bundle and save' tool kits are absent from the 113-item Bonsai Tools collection and from all 30 homepage tiles; found only via search (https://store.bonsaitonight.com/search?q=kit)",
+   "offer_fit": "A",
+   "tool_idea": "Starter-kit builder comparing the 6 kits against buying tools singly",
+   "ad_angle": "Bonsai teacher's own tool picks; 'the only tools you won't need to upgrade'",
+   "contact_pages": [
+    "https://store.bonsaitonight.com/pages/about"
+   ]
+  },
+  {
+   "brand": "Spicekick",
+   "domain": "spicekick.com",
+   "category": "seasoning kits",
+   "hero_product": "Gift Box for Cooks (6 blends)",
+   "why_now": "Holiday Spice Gift Set (4-pack) text says 'seven of our top-selling spice kits' but lists 4 flavours; 9 overlapping gift sets incl. two near-identical 7-packs (https://spicekick.com/collections/food-gift-boxes)",
+   "offer_fit": "A",
+   "tool_idea": "Build-your-gift-box bundler with side-by-side comparison",
+   "ad_angle": "Dietitian-made 20-minute dinners",
+   "contact_pages": [
+    "https://spicekick.com/pages/contact-us",
+    "https://spicekick.com/pages/about-us"
+   ]
+  },
+  {
+   "brand": "Oak City Spice Blends",
+   "domain": "oakcityspiceblends.com",
+   "category": "spice blends",
+   "hero_product": "Viking Salt; medieval blends",
+   "why_now": "Raleigh Rub page has two ingredient lists (paprika vs hot paprika); ~54 blends with no gift set in December",
+   "offer_fit": "A",
+   "tool_idea": "Flavor finder + 3/5/7 blend gift bundler",
+   "ad_angle": "Recipes from 14th-century cookbooks for tonight's dinner",
+   "contact_pages": [
+    "https://www.oakcityspiceblends.com/about-4"
+   ]
+  },
+  {
+   "brand": "Sofia Invitations and Prints",
+   "domain": "sofiainvitations.com",
+   "category": "letterpress stationery",
+   "hero_product": "Deckled-edge letterpress invitations",
+   "why_now": "Color Options page: 'Purchase Swatch Sample Pack below!' but only 'Sold Out' follows (https://www.sofiainvitations.com/purchase/p/colors)",
+   "offer_fit": "A",
+   "tool_idea": "Invitation suite builder feeding Get A Quote",
+   "ad_angle": "Antique letterpress / laser-cut process ASMR",
+   "contact_pages": [
+    "https://www.sofiainvitations.com/aboutus"
+   ]
+  },
+  {
+   "brand": "Lucky Dog Hot Sauce",
+   "domain": "luckydoghotsauce.com",
+   "category": "hot sauce",
+   "hero_product": "4-Pack Gift Boxes",
+   "why_now": "Visible 'Liquid error (layout/theme line 245)' on gift box page; banner 'from $41.95' vs page $41.99; box contents not named",
+   "offer_fit": "A",
+   "tool_idea": "Heat-ladder gift box builder",
+   "ad_angle": "Hot sauce that doesn't ruin food; gift for the hard-to-buy-for",
+   "contact_pages": [
+    "https://luckydoghotsauce.com/pages/about-us"
+   ]
+  },
+  {
+   "brand": "Culture Hot Sauce",
+   "domain": "culturehotsauce.com",
+   "category": "hot sauce",
+   "hero_product": "Bar Sauce",
+   "why_now": "Best Seller's Pack bundle not in gift-sets collection",
+   "offer_fit": "A",
+   "tool_idea": "Flavor-passport bundler",
+   "ad_angle": "Farmers-market tasting reactions",
+   "contact_pages": [
+    "https://www.culturehotsauce.com/pages/wholesale"
+   ]
+  }
+ ],
+ "queries": [
+  "handmade wooden jigsaw puzzle maker small family business shop",
+  "small batch spice blends family owned online shop founder story",
+  "handmade leather wallet workshop USA owner our story small shop",
+  "letterpress stationery studio small business shop holiday cards owner",
+  "handmade cold process soap company family owned US gift sets shop",
+  "small batch hot honey OR maple syrup family farm online store founder gift box",
+  "handmade fishing lures small business owner online shop USA family",
+  "independent board game publisher one-person small US shop",
+  "bonsai tools and pots small US online shop owner family run",
+  "calligraphy pen nibs ink supply shop run by calligrapher",
+  "mushroom grow kit small business founder online shop",
+  "traditional archery bows small shop owner",
+  "sourdough baking supplies bannetons small shop owner",
+  "woodturning pen kits blanks small family business",
+  "(helper agents) hot sauce, aquarium shrimp/plants, kites, disc golf, fly tying, model kits, skincare/soap, stationery, puzzles/toys, spices, incense, leather"
+ ]
+}

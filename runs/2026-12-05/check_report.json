@@ -1,0 +1,37 @@
+[
+  {
+    "brand": "Bonsai Tonight Store",
+    "to": "jonas@bonsaitonight.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Spicekick",
+    "to": "michelle@spicekick.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Oak City Spice Blends",
+    "to": "michel@oakcityspiceblends.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Sofia Invitations and Prints",
+    "to": "sofia@sofiainvitations.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "brand": "Lucky Dog Hot Sauce",
+    "to": "scott@luckydoghotsauce.com",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  }
+]
