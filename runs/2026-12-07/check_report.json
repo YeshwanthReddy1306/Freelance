@@ -1,0 +1,47 @@
+[
+  {
+    "brand": "JPaks",
+    "to": "joe@jpaks.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Somerville Chocolate",
+    "to": "eric@somervillechocolate.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Wickry",
+    "to": "collette@wickry.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Jonas Blade & Metalworks",
+    "to": "zack@jonasblade.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "The Caramel House",
+    "to": "janet@thecaramelhouse.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]

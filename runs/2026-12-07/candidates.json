@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-07",
+ "queries": [
+  "small batch handmade leather goods shop founder",
+  "family-owned loose leaf tea shop gift sampler",
+  "small batch hot honey founder gift set",
+  "independent letterpress stationery studio holiday cards owner",
+  "small batch candle company owner email",
+  "handmade cutting board woodshop engraving",
+  "woman-owned spice blend gift box",
+  "fly fishing tackle maker small shop",
+  "small batch soap sampler family run",
+  "husband and wife coffee roaster sampler",
+  "small batch jam company gift box",
+  "handmade ceramic mug studio",
+  "small batch hot sauce founder variety pack",
+  "handmade wooden toys family workshop",
+  "small apiary varietal honey gift box",
+  "plus two research sub-batches: woodworking/leather/knives/food/candles and hobby gear/sewing/bike bags/chocolate"
+ ],
+ "prospects": [
+  {
+   "brand": "JPaks",
+   "domain": "jpaks.com",
+   "status": "drafted",
+   "contact": "joe@jpaks.com",
+   "notes": "offer A; used/demo pak finder + new-pak fit builder by frame size; owner Joe Tonsager; draft r-6055569244749917479"
+  },
+  {
+   "brand": "Somerville Chocolate",
+   "domain": "somervillechocolate.com",
+   "status": "drafted",
+   "contact": "eric@somervillechocolate.com",
+   "notes": "offer A; CSA join/gift picker (full vs half season, pickup vs mail); owner Eric Parkes; draft r-3169127703686902206"
+  },
+  {
+   "brand": "Wickry",
+   "domain": "wickry.com",
+   "status": "drafted",
+   "contact": "collette@wickry.com",
+   "notes": "offer A; scent finder/gift bundler on own site (sells only via Etsy); owner Collette; draft r-1059767638948283125"
+  },
+  {
+   "brand": "Jonas Blade & Metalworks",
+   "domain": "jonasblade.com",
+   "status": "drafted",
+   "contact": "zack@jonasblade.com",
+   "notes": "offer A; knife chooser (culinary/field, steel, budget) + commission estimator; owner Zack Jonas; draft r6984780191413748890"
+  },
+  {
+   "brand": "The Caramel House",
+   "domain": "thecaramelhouse.com",
+   "status": "drafted",
+   "contact": "janet@thecaramelhouse.com",
+   "notes": "offer A; caramel box builder (pieces x flavors) + gift tote picker; owner Janet Ansehl Shulman; draft r8049071584211636605"
+  },
+  {
+   "brand": "Itch to Stitch",
+   "domain": "itch-to-stitch.com",
+   "status": "backup",
+   "contact": "kennis.wong@itch-to-stitch.com",
+   "notes": "owner Kennis Wong lives in Costa Rica (US mailbox in NC); visible issue: My New Book page lists Book Depository (closed 2023); not drafted (US focus, cap of 5)"
+  },
+  {
+   "brand": "Coastline Leather Goods",
+   "domain": "coastlineleathergoods.com",
+   "status": "backup",
+   "contact": "nick@coastlineleathergoods.com",
+   "notes": "owner Nick Testa; two near-identical Pismo PDF template listings, one calls wallet a card holder; Best Sellers lead item sold out; not drafted (cap of 5)"
+  },
+  {
+   "brand": "Quilty Love",
+   "domain": "quiltylove.com",
+   "status": "backup",
+   "contact": "emily@quiltylove.com",
+   "notes": "owner Emily Dennis; SALE menu collection reportedly empty but not confirmed in browser"
+  },
+  {
+   "brand": "ZVEX Effects",
+   "domain": "zvex.com",
+   "status": "backup",
+   "contact": "zack@zvex.com",
+   "notes": "zack@ visible; Sylvia Massey typo; team size/founder not confirmed on site"
+  },
+  {
+   "brand": "Bee Hollow Farm",
+   "domain": "beehollowfarm.com",
+   "status": "skipped_weak_fit",
+   "contact": "",
+   "notes": "only first name Paul; minor typos only"
+  },
+  {
+   "brand": "The Honeybee Family",
+   "domain": "thehoneybeefamily.com",
+   "status": "no_owner_contact",
+   "contact": "",
+   "notes": "tyler@ visible but no owner named; likely larger pollination business"
+  },
+  {
+   "brand": "Huckleberry Letterpress",
+   "domain": "",
+   "status": "not_shopify",
+   "contact": "",
+   "notes": "sells only via Etsy/Faire"
+  },
+  {
+   "brand": "Prospect Jam Co",
+   "domain": "prospectjamco.com",
+   "status": "no_owner_contact",
+   "contact": "",
+   "notes": "hello@ visible; emily@ only as email icon link (not text)"
+  },
+  {
+   "brand": "Secret Aardvark",
+   "domain": "secretaardvark.com",
+   "status": "skipped_weak_fit",
+   "contact": "",
+   "notes": "1,000+ stores (mid-size); kip@ not a named owner"
+  },
+  {
+   "brand": "Curio Spice",
+   "domain": "curiospice.com",
+   "status": "no_owner_contact",
+   "contact": "",
+   "notes": "info/support/marketing/wholesale only; B Corp, larger"
+  },
+  {
+   "brand": "Blake Hill Preserves",
+   "domain": "blakehillpreserves.com",
+   "status": "no_contact_found",
+   "contact": "",
+   "notes": "info@ only"
+  },
+  {
+   "brand": "Huckle Bee Farms",
+   "domain": "hucklebeefarms.com",
+   "status": "no_contact_found",
+   "contact": "",
+   "notes": "customerservice@ only"
+  },
+  {
+   "brand": "Local Hive Honey",
+   "domain": "localhivehoney.com",
+   "status": "no_contact_found",
+   "contact": "",
+   "notes": "info@ only; larger"
+  },
+  {
+   "brand": "Mike and Niki's Honey",
+   "domain": "mikeandnikishoney.com",
+   "status": "no_contact_found",
+   "contact": "",
+   "notes": "info@ only"
+  }
+ ]
+}
