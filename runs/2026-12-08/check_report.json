@@ -1,0 +1,11 @@
+[
+  {
+    "brand": "The Artisan Gift Boxes",
+    "to": "catherine@theartisangiftboxes.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]
