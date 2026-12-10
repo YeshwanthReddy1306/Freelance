@@ -1,0 +1,11 @@
+[
+  {
+    "brand": "Rooh Candle Co",
+    "to": "sajni@roohcandleco.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]
