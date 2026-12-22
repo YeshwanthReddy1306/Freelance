@@ -1,0 +1,24 @@
+[
+  {
+    "brand": "Frosty Fly",
+    "to": "boris@frostyfly.com",
+    "pass": false,
+    "errors": [
+      "already in ledger as 'drafted' (Frosty Fly): rule 5, check thread instead"
+    ],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Southern Caramel",
+    "to": "sarah@southerncaramel.com",
+    "pass": false,
+    "errors": [
+      "already in ledger as 'drafted' (Southern Caramel): rule 5, check thread instead"
+    ],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]

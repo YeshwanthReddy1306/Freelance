@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-22",
+ "prospects": [
+  {
+   "brand": "Bee's Nees",
+   "domain": "beesnees.com",
+   "status": "drafted",
+   "contact": "katie@beesnees.com",
+   "notes": "the menu on your product pages"
+  },
+  {
+   "brand": "Sterling Tool Works",
+   "domain": "sterlingtoolworks.com",
+   "status": "drafted",
+   "contact": "chris@sterlingtoolworks.com",
+   "notes": "the new products link on your homepage"
+  },
+  {
+   "brand": "The Leather Smithy",
+   "domain": "theleathersmithy.com",
+   "status": "drafted",
+   "contact": "lauren@theleathersmithy.com",
+   "notes": "the banner at the top of your shop"
+  },
+  {
+   "brand": "Brookwood Leather",
+   "domain": "brookwoodleather.com",
+   "status": "drafted",
+   "contact": "bob@brookwoodleather.com",
+   "notes": "the premier guitar video link"
+  }
+ ],
+ "queries": [
+  "web search for founder/owner contact pages (tea, leather, soap, dog gear, yarn, food, strap makers, fly nets, sewing patterns)",
+  "direct fetch of contact/about pages on candidate domains for named addresses"
+ ]
+}

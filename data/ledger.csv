@@ -91,7 +91,7 @@ Almost Heaven Saunas,almostheaven.com,sales@almostheaven.com,,autoreply,2026-11-
 Yardbird,yardbird.com,hello@yardbird.com,,autoreply,2026-11-22,2026-11-22,Customer Experience Team autoresponse (office hours); offer-first to hello@
 Rumpl,rumpl.com,marketing@rumpl.com,,autoreply,2026-11-22,2026-11-22,Marketing autoresponse: will follow up only if interested; pointed to info@rumpl.com and a PR agency
 Medley,medleyhome.com,hello@medleyhome.com,,autoreply,2026-11-22,2026-11-22,After-hours autoresponse; offer-first to hello@
-Mingle Mocktails,minglemocktails.com,help@minglemocktails.com,found in sent mail 2026-11-30 triage,question,2026-11-23,2026-11-30,"Problem-first (hidden 15% offer, stray asterisks). Support sent promo code, then 11-24 ""Will pass this along to the team"". Wait."
+Mingle Mocktails,minglemocktails.com,help@minglemocktails.com,found in sent mail 2026-11-30 triage,negative,2026-11-23,2026-12-22,"Problem-first (hidden 15% offer, stray asterisks). Support sent promo code, then 11-24 ""Will pass this along to the team"". Wait.; 12-11 Mingle Help declined (not able to participate)"
 Diggs,diggs.pet,help@diggs.pet,found in sent mail 2026-11-30 triage,autoreply,2026-11-20,2026-11-30,Care Team autoresponse 11-20
 Fable Pets,fablepets.com,help@fablepets.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,
 BigBarker,bigbarker.com,info@bigbarker.com,found in sent mail 2026-11-30 triage,contacted,2026-11-20,2026-11-30,
@@ -184,11 +184,11 @@ Spicekick,spicekick.com,michelle@spicekick.com,found in sent mail 2026-12-07 tri
 Oak City Spice Blends,oakcityspiceblends.com,michel@oakcityspiceblends.com,found in sent mail 2026-12-07 triage,contacted,2026-12-05,2026-12-07,sent outside pipeline; 'Two ingredient lists on the Raleigh Rub page'; no reply by 7 Dec
 Sofia Invitations,sofiainvitations.com,sofia@sofiainvitations.com,found in sent mail 2026-12-07 triage,contacted,2026-12-05,2026-12-07,sent outside pipeline; 'The swatch sample pack on your Color Options page'; no reply by 7 Dec
 Lucky Dog Hot Sauce,luckydoghotsauce.com,scott@luckydoghotsauce.com,found in sent mail 2026-12-07 triage,contacted,2026-12-05,2026-12-07,sent outside pipeline; 'An error line on your 4-Pack Gift Box page'; no reply by 7 Dec
-JPaks,jpaks.com,joe@jpaks.com,https://jpaks.com/used-paks,drafted,,2026-12-07,offer A; used/demo pak finder + new-pak fit builder by frame size; owner Joe Tonsager; draft r-6055569244749917479
-Somerville Chocolate,somervillechocolate.com,eric@somervillechocolate.com,https://www.somervillechocolate.com/contact/,drafted,,2026-12-07,"offer A; CSA join/gift picker (full vs half season, pickup vs mail); owner Eric Parkes; draft r-3169127703686902206"
-Wickry,wickry.com,collette@wickry.com,https://wickry.com/,drafted,,2026-12-07,offer A; scent finder/gift bundler on own site (sells only via Etsy); owner Collette; draft r-1059767638948283125
-Jonas Blade & Metalworks,jonasblade.com,zack@jonasblade.com,https://jonasblade.com/contact/,drafted,,2026-12-07,"offer A; knife chooser (culinary/field, steel, budget) + commission estimator; owner Zack Jonas; draft r6984780191413748890"
-The Caramel House,thecaramelhouse.com,janet@thecaramelhouse.com,https://thecaramelhouse.com/come-visit-us/,drafted,,2026-12-07,offer A; caramel box builder (pieces x flavors) + gift tote picker; owner Janet Ansehl Shulman; draft r8049071584211636605
+JPaks,jpaks.com,joe@jpaks.com,https://jpaks.com/used-paks,contacted,,2026-12-07,offer A; used/demo pak finder + new-pak fit builder by frame size; owner Joe Tonsager; draft r-6055569244749917479
+Somerville Chocolate,somervillechocolate.com,eric@somervillechocolate.com,https://www.somervillechocolate.com/contact/,contacted,,2026-12-10,"offer A; CSA join/gift picker (full vs half season, pickup vs mail); owner Eric Parkes; draft r-3169127703686902206"
+Wickry,wickry.com,collette@wickry.com,https://wickry.com/,contacted,,2026-12-10,offer A; scent finder/gift bundler on own site (sells only via Etsy); owner Collette; draft r-1059767638948283125
+Jonas Blade & Metalworks,jonasblade.com,zack@jonasblade.com,https://jonasblade.com/contact/,contacted,,2026-12-10,"offer A; knife chooser (culinary/field, steel, budget) + commission estimator; owner Zack Jonas; draft r6984780191413748890"
+The Caramel House,thecaramelhouse.com,janet@thecaramelhouse.com,https://thecaramelhouse.com/come-visit-us/,contacted,,2026-12-10,offer A; caramel box builder (pieces x flavors) + gift tote picker; owner Janet Ansehl Shulman; draft r8049071584211636605
 Itch to Stitch,itch-to-stitch.com,kennis.wong@itch-to-stitch.com,https://itch-to-stitch.com/about,backup,,2026-12-07,"owner Kennis Wong lives in Costa Rica (US mailbox in NC); visible issue: My New Book page lists Book Depository (closed 2023); not drafted (US focus, cap of 5)"
 Coastline Leather Goods,coastlineleathergoods.com,nick@coastlineleathergoods.com,https://www.coastlineleathergoods.com/store/p/pismo-classic-bifold-wallet,backup,,2026-12-07,"owner Nick Testa; two near-identical Pismo PDF template listings, one calls wallet a card holder; Best Sellers lead item sold out; not drafted (cap of 5)"
 Quilty Love,quiltylove.com,emily@quiltylove.com,https://quiltylove.com/contact,backup,,2026-12-07,owner Emily Dennis; SALE menu collection reportedly empty but not confirmed in browser
@@ -203,3 +203,78 @@ Blake Hill Preserves,blakehillpreserves.com,,,no_contact_found,,2026-12-07,info@
 Huckle Bee Farms,hucklebeefarms.com,,,no_contact_found,,2026-12-07,customerservice@ only
 Local Hive Honey,localhivehoney.com,,,no_contact_found,,2026-12-07,info@ only; larger
 Mike and Niki's Honey,mikeandnikishoney.com,,,no_contact_found,,2026-12-07,info@ only
+The Artisan Gift Boxes,theartisangiftboxes.com,catherine@theartisangiftboxes.com,https://theartisangiftboxes.com/pages/our-story,drafted,,2026-12-08,offer fit A; box-builder/gift picker; team size unverified
+Lost Dutchman Leather,lostdutchmanleather.com,,https://www.lostdutchmanleather.com/,no_contact_found,,2026-12-08,team of 8; only support@ shown
+Terrarium Tribe,terrariumtribe.com,dan@terrariumtribe.com,https://terrariumtribe.com/contact/,skipped_shop_closed,,2026-12-09,Business Enquiries address for Dan (founder Dan Jones) but shop.terrariumtribe.com shows 'temporarily closed' banner and key products sold out; revisit once reopened (check Gmail first)
+Lancaster Cast Iron,lancastercastiron.com,,https://lancastercastiron.com/pages/contact,no_contact_found,,2026-12-09,only info@ published; no named owner address
+Neherpetoculture,neherpetoculture.com,,https://www.neherpetoculture.com/aboutus,no_contact_found,,2026-12-09,only support@ published
+Kombucha Kamp,kombuchakamp.com,,https://www.kombuchakamp.com/contact-us/,no_contact_found,,2026-12-09,only customerservice@ published
+Lemur Ink,lemurink.com,,https://www.lemurink.com/pages/contact,form_only,,2026-12-15,owner unnamed; no email on site
+UnBound Archery,unboundarchery.com,,https://www.unboundarchery.com/contact,no_contact_found,,2026-12-09,only gmail address published
+DaLuca Straps,dalucastraps.com,,https://dalucastraps.com/pages/contact-us,no_contact_found,,2026-12-09,only info@ published
+Artisan Straps,artisanstraps.com,,https://artisanstraps.com/pages/about-us,no_contact_found,,2026-12-09,only info@ published; Sydney-based
+Rooh Candle Co,roohcandleco.com,sajni@roohcandleco.com,https://roohcandleco.com/pages/contact-us,contacted,,2026-12-22,offer A; scent finder/gift bundler; owner Sajni; draft r3354236351487005728; found sent 12-10
+Artisan Gift Boxes,theartisangiftboxes.com,catherine@theartisangiftboxes.com,found in sent mail 2026-12-10 triage,contacted,2026-12-08,2026-12-10,sent outside pipeline; 'two zero-price items on your shop page'; no reply by 10 Dec
+Connecticut Soap & Candles,connecticutsoapandcandles.com,,https://connecticutsoapandcandles.com/pages/contact,no_contact_found,,2026-12-10,founder Julie; only ctsoapandcandles@yahoo.com (webmail)
+Endle Home Goods,endlehomegoods.bigcartel.com,,,skipped_weak_fit,,2026-12-10,site is a coming-soon placeholder; no owner or contact
+Leather Works Minnesota,,,,no_contact_found,,2026-12-10,owners Kent and Lee Begnaud; no site or email found
+Hackberry Tea,hackberrytea.com,,https://www.hackberrytea.com/pages/contact-us,no_contact_found,,2026-12-15,sales@ only; no named owner
+Short and Stout Tea,shortandstouttea.com,,https://shortandstouttea.com/pages/about-us-new,no_contact_found,,2026-12-11,no address shown on about page; owners Matt and Joyce (no surnames)
+Chagrin Valley Soap & Salve,chagrinvalleysoapandsalve.com,,https://www.chagrinvalleysoapandsalve.com/pages/our-story,no_contact_found,,2026-12-11,no address on story page; founder Ida (no surname)
+Bend Soap,bendsoap.com,,https://www.bendsoap.com/our-story,no_owner_contact,,2026-12-11,only info@ in footer
+Walnut Studiolo,walnutstudiolo.com,,,no_contact_found,,2026-12-18,gmail only
+Foxblossom,foxblossom.com,,https://www.foxblossom.com/pages/about-us,no_contact_found,,2026-12-12,founder Amanda named; no email on site
+Popov Leather,popovleather.com,,https://popovleather.com/pages/about,no_contact_found,,2026-12-12,18 staff (too big); no named email
+Giften Market,giftenmarket.com,,https://www.giftenmarket.com/pages/about-us,no_contact_found,,2026-12-12,founder Martha Krueger; no email on site
+Pepper Jane's,pepperjanes.com,,https://pepperjanes.com/pages/about-us,no_contact_found,,2026-12-12,only customerservice@ shown
+Five Oaks Farm,fiveoaksfarmal.com,,https://shop.fiveoaksfarmal.com/pages/about-us,no_contact_found,,2026-12-12,only info@ shown; owner unnamed
+Finding Home Farms,findinghomefarms.com,,https://findinghomefarms.com/pages/contact-us,no_contact_found,,2026-12-15,hello@ only
+Blanket Creek Pottery,blanketcreekpottery.com,,https://blanketcreekpottery.com/pages/about-us,no_contact_found,,2026-12-14,Only support@ published; owners Paul Borian and Yael Neeman-Borian
+Lichty Guitars,lichtyguitars.com,,https://lichtyguitars.com,no_contact_found,,2026-12-14,Only a gmail address; no longer taking custom orders
+Kind Reason Co,kindreasonco.ca,,https://kindreasonco.ca/,skipped_not_us,,2026-12-14,Canadian; no owner or email shown
+Pluck Teas,pluckteas.com,,,no_contact_found,,2026-12-14,About page 404; no address found
+Two Leaves Tea,twoleavestea.com,,https://www.twoleavestea.com/pages/our-story,no_contact_found,,2026-12-14,Founder Richard Rosenfeld; no address published
+Frosty Fly,frostyfly.com,boris@frostyfly.com,https://frostyfly.com/pages/about-us,drafted,,2026-12-15,AIRBLITZ page shows Low stock + Sold out; founder Boris Cetkovic; CAD pricing (likely Canada)
+Southern Caramel,southerncaramel.com,sarah@southerncaramel.com,https://southerncaramel.com/pages/contact,drafted,,2026-12-15,founder Sarah Smith; seasonal flavor copy vs shop cards
+Thistle & Sprig,thistleandsprig.com,,,no_contact_found,,2026-12-15,no owner or email visible
+Sow Right Seeds,sowrightseeds.com,,https://sowrightseeds.com/about-us,no_contact_found,,2026-12-15,support@ only
+Living Seed Company,livingseedcompany.com,,https://www.livingseedcompany.com/pages/contact-us,no_contact_found,,2026-12-15,info@/orders@ only
+Seed Therapy,seedtherapy.com,,https://seedtherapy.com/pages/about-us,no_contact_found,,2026-12-15,shared seeds@ only
+Michigan Maple Farms,michiganmaplefarms.com,,,no_contact_found,,2026-12-15,no address found
+Tight Lines Fly Fishing,tightlinesflyfishing.com,,https://tightlinesflyfishing.com/about-tlff,no_contact_found,,2026-12-15,owners Andrew and Nancy Moy but no email on About
+Maria's Hot Sauce,mariashotsauce.com,,https://mariashotsauce.com,no_contact_found,,2026-12-17,no owner email on site; contact form only
+Andor Peppers,andorpeppers.com,,,no_contact_found,,2026-12-18,no owner named; form only
+Not Too Hot Sauce,nottoohotsauce.com,,https://www.nottoohotsauce.com/pages/contact,no_contact_found,,2026-12-17,only shared hello@ inbox
+Christoph Joseph Leather,christophjosephleather.com,,https://www.christophjosephleather.com,no_contact_found,,2026-12-17,no email; owner not named
+Foundry Outdoors,foundryoutdoors.com,,,no_contact_found,,2026-12-21,founder Eli Williams; email obfuscated on About page so not verifiable verbatim
+My Spice Buds,myspicebuds.com,,,no_contact_found,,2026-12-18,support@ only
+Igloo Letterpress,iglooletterpress.com,,,no_contact_found,,2026-12-18,info@ only (owner Allison Chapman)
+Vintage Alchemy,vintagealchemyshop.com,,,no_contact_found,,2026-12-18,gmail only
+ArtfulTea,artfultea.com,,,no_contact_found,,2026-12-18,form/phone only
+Happy Earth Tea,happyearthtea.com,,,no_contact_found,,2026-12-18,info@ only
+Truetone,truetone.com,,,no_contact_found,,2026-12-18,no visible email
+Foxhound Bee Company,foxhoundbeecompany.com,,,no_contact_found,,2026-12-18,no visible email
+The Bee Supply,thebeesupply.com,,,no_contact_found,,2026-12-18,info@ only
+SoCal Brewing Supply,socalbrewingsupply.com,,,no_contact_found,,2026-12-18,orders@ only
+Craftabrew,craftabrew.com,,,no_contact_found,,2026-12-18,support@ only
+Tom's Studio,tomsstudio.com,,,no_contact_found,,2026-12-18,hello@ only
+The Fly Fishing Place,theflyfishingplace.com,,,no_contact_found,,2026-12-18,editors@ only
+Bullmoose Softgoods,bullmoosesoftgoods.com,,,no_contact_found,,2026-12-18,no visible email on homepage
+Mississippi Candle Company,mississippicandle.com,,https://mississippicandle.com/pages/about-us,no_contact_found,,2026-12-19,Founder Jessica Simon named; no personal email on about page; contact page 404
+Sweet Water Decor,sweetwaterdecor.com,,https://sweetwaterdecor.com/pages/about-us,no_contact_found,,2026-12-19,Founder Melissa Horvath; no email on page; team 40+ (too large)
+Garsnett Beacon Candle Co,garsnettbeacon.com,,,no_contact_found,,2026-12-21,founders Chad and Sabastian Garsnett; no email on site (contact form only); not drafted
+Uproot Teas,uprootteas.com,,,no_contact_found,,2026-12-21,only hello@uprootteas.com (shared inbox); founder named Cindy only
+Flora Candle Company,floracandlecompany.com,,,no_contact_found,,2026-12-21,owner Nolan Willhite per local directory; site returned no contact details
+Silverhand Creative,silverhandstore.com,,,no_contact_found,,2026-12-21,UK; only contact@ shared inbox; owner unnamed
+Melange Apothecary,melangeapothecary.bigcartel.com,,,no_contact_found,,2026-12-21,shop under construction; no contact
+Bee's Nees,beesnees.com,katie@beesnees.com,https://www.beesnees.com/contact,drafted,,2026-12-22,offer A; home-goods colour/collection picker; founder Katie Denton; white-on-white menu on product pages; draft r-2219062641701494297
+Sterling Tool Works,sterlingtoolworks.com,chris@sterlingtoolworks.com,https://www.sterlingtoolworks.com/contact/,drafted,,2026-12-22,offer A; dovetail tool chooser; founder Chris Kuehn (part-time business); New Products link 404; draft r-902993354053093749
+The Leather Smithy,theleathersmithy.com,lauren@theleathersmithy.com,https://theleathersmithy.com/contact/,drafted,,2026-12-22,offer A; strap builder; founder Lauren Gosciminski; dated holiday banner + typo; draft r6370948637475155163
+Brookwood Leather,brookwoodleather.com,bob@brookwoodleather.com,https://www.brookwoodleather.com/order_and_contact_info,drafted,,2026-12-22,offer A; strap configurator with price; one-man shop (Bob); dead Premier Guitar video link; draft r22870345516697342
+Moreland (outside pipeline),moreland.com,emily@moreland.com,found in sent mail 2026-12-22 triage,contacted,2026-12-12,2026-12-22,sent outside pipeline: Your listing ads this month
+Elk Springs Resort (outside pipeline),elkspringsresort.com,andy@elkspringsresort.com,found in sent mail 2026-12-22 triage,contacted,2026-12-12,2026-12-22,sent outside pipeline: Your fall savings ad
+Lucy Cole (outside pipeline),lucycole.com.au,lucy@lucycole.com.au,found in sent mail 2026-12-22 triage,contacted,2026-12-12,2026-12-22,sent outside pipeline: 72 Lakeview Boulevard
+Momentum Tekno Data Semesta (outside pipeline),momentumteknodatasemesta.com,admin@momentumteknodatasemesta.com,found in sent mail 2026-12-22 triage,contacted,2026-12-09,2026-12-22,sent outside pipeline: for Pak Eko
+Walker & Williams,walkerandwilliams.com,,https://walkerandwilliams.com/,skipped_weak_fit,,2026-12-22,established maker since 1894; address is initials only
+Couch Guitar Straps,couchguitarstraps.com,,https://couchguitarstraps.com/contact,no_contact_found,,2026-12-22,only shared buy@
+Mud & Magnolia,mudandmagnolia.com,,https://mudandmagnolia.com/,skipped_weak_fit,,2026-12-22,"photography/design studio, not a product store"

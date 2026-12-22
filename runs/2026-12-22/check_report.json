@@ -1,0 +1,38 @@
+[
+  {
+    "brand": "Bee's Nees",
+    "to": "katie@beesnees.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Sterling Tool Works",
+    "to": "chris@sterlingtoolworks.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "The Leather Smithy",
+    "to": "lauren@theleathersmithy.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Brookwood Leather",
+    "to": "bob@brookwoodleather.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]
