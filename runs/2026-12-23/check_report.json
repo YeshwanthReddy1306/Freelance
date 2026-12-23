@@ -1,0 +1,47 @@
+[
+  {
+    "brand": "Mushroom Adventures",
+    "to": "Donald@mushroomadventures.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Oceana Ukuleles",
+    "to": "zac@oceanaukuleles.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "The Nibsmith",
+    "to": "dan@thenibsmith.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Backyard Spice Company",
+    "to": "Nickcasso@backyardspicecompany.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Moglea",
+    "to": "meg@moglea.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]
