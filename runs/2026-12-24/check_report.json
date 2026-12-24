@@ -1,0 +1,47 @@
+[
+  {
+    "brand": "Isaiah Schroeder Knifeworks",
+    "to": "isaiah@schroederknifeworks.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Molly Dingledine Jewelry",
+    "to": "molly@mollydingledine.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Liz Kelly Pottery",
+    "to": "liz@lizkellypottery.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Common Grace Pottery",
+    "to": "melodie@melodiegrace.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Rag & Bone Bindery",
+    "to": "jason@ragandbonebindery.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]

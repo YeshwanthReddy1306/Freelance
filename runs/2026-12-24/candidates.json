@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-24",
+  "queries": [
+    "handmade knives / woodworking hand tools / cast iron / small camping gear makers",
+    "indie board games, jigsaw puzzles, stationery and paper goods, wooden toys, kites, model kits",
+    "small coffee roasters, baking mixes, jerky, pet treats, handmade jewelry and ceramics"
+  ],
+  "prospects": [
+    {
+      "brand": "Isaiah Schroeder Knifeworks",
+      "domain": "schroederknifeworks.com",
+      "category": "handmade knives",
+      "offer_fit": "A"
+    },
+    {
+      "brand": "Molly Dingledine Jewelry",
+      "domain": "mollydingledine.com",
+      "category": "handmade jewelry",
+      "offer_fit": "A"
+    },
+    {
+      "brand": "Liz Kelly Pottery",
+      "domain": "lizkellypottery.com",
+      "category": "ceramics",
+      "offer_fit": "A"
+    },
+    {
+      "brand": "Common Grace Pottery",
+      "domain": "commongracepottery.com",
+      "category": "ceramics",
+      "offer_fit": "A"
+    },
+    {
+      "brand": "Rag & Bone Bindery",
+      "domain": "ragandbonebindery.com",
+      "category": "albums and journals",
+      "offer_fit": "A"
+    },
+    {
+      "brand": "Becca Webb Pottery",
+      "domain": "beccapottery.com",
+      "category": "ceramics",
+      "offer_fit": "A"
+    },
+    {
+      "brand": "Moglea",
+      "domain": "moglea.com",
+      "category": "stationery",
+      "offer_fit": "A"
+    },
+    {
+      "brand": "Lanier Pens",
+      "domain": "lanierpens.com",
+      "category": "pens",
+      "offer_fit": "A"
+    }
+  ]
+}
