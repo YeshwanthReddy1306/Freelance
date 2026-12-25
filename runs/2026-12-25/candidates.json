@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-25",
+  "queries": [
+    "small batch leather goods handmade USA",
+    "small batch hot sauce family owned",
+    "handmade fly fishing gear small shop",
+    "small batch candle company founder",
+    "handmade cutting boards woodworking",
+    "small batch coffee roaster family owned",
+    "handmade natural skincare founder-led",
+    "indie yarn dyer",
+    "small batch loose leaf tea woman owned",
+    "handmade dog collars leashes",
+    "small batch jam honey farm",
+    "handmade wooden toys husband and wife",
+    "small batch spice blends",
+    "handmade soap cold process",
+    "indie board game accessories handmade dice",
+    "handmade ceramic planters studio",
+    "small batch jerky bbq rub",
+    "handmade baby clothes mom-owned"
+  ],
+  "prospects": [
+    {
+      "brand": "Storehouse Tea",
+      "domain": "storehousetea.com",
+      "to": "dan@storehousetea.com",
+      "source_url": "https://storehousetea.com/pages/contact-us"
+    },
+    {
+      "brand": "Primrose Candle Company",
+      "domain": "primrosecandleco.com",
+      "to": "kelsey@primrosecandleco.com",
+      "source_url": "https://primrosecandleco.com/pages/faq"
+    },
+    {
+      "brand": "Elevate Fly Fishing",
+      "domain": "elevateflyfishing.com",
+      "to": "trevor@elevateflyfishing.com",
+      "source_url": "https://elevateflyfishing.com/"
+    },
+    {
+      "brand": "Plays In Mud Pottery",
+      "domain": "playsinmud.com",
+      "to": "kelsey@playsinmud.com",
+      "source_url": "https://www.playsinmud.com/"
+    },
+    {
+      "brand": "Cryptid Dicecraft",
+      "domain": "cryptiddicecraft.com",
+      "to": "kira@cryptiddicecraft.com",
+      "source_url": "https://cryptiddicecraft.com/pages/contact"
+    }
+  ],
+  "screened_domains": 109
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "brand": "Storehouse Tea",
+    "to": "dan@storehousetea.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Primrose Candle Company",
+    "to": "kelsey@primrosecandleco.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Elevate Fly Fishing",
+    "to": "trevor@elevateflyfishing.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Plays In Mud Pottery",
+    "to": "kelsey@playsinmud.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Cryptid Dicecraft",
+    "to": "kira@cryptiddicecraft.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]

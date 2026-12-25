@@ -1,0 +1,62 @@
+[
+  {
+    "brand": "Storehouse Tea",
+    "domain": "storehousetea.com",
+    "owner": "Dan Hershman",
+    "to": "dan@storehousetea.com",
+    "subject": "a tab on your homepage",
+    "pitch": "I was scrolling your homepage and clicked through the Browse our Selections tabs. One tab is labelled Collection title and shows sample items like a backpack, a sneaker and sunglasses marked Product title, which looks like leftover theme filler. A tea shopper landing there might be a bit puzzled. Want me to send a quick screenshot?",
+    "source_url": "https://storehousetea.com/pages/contact-us",
+    "source_quote": "Wholesale Inquires: For North America Wholesale Tea inquiries interested in developing a wholesale account, please call us at 440-708-3872 or email us at dan@storehousetea.com.",
+    "instagram": "https://www.instagram.com/storehouse_tea/",
+    "linkedin": ""
+  },
+  {
+    "brand": "Primrose Candle Company",
+    "domain": "primrosecandleco.com",
+    "owner": "Kelsey",
+    "to": "kelsey@primrosecandleco.com",
+    "subject": "your giving back page",
+    "pitch": "I wanted to read about your donation promise, but the Giving Back link in the menu and the Learn More button on your homepage both opened a page-not-found screen for me. The Contact Us button at the bottom of the FAQ didn't seem to open an email either. It would be a shame for people to miss the charity story. Want me to send a quick screenshot?",
+    "source_url": "https://primrosecandleco.com/pages/faq",
+    "source_quote": "Please get in touch at kelsey@primrosecandleco.com to receive more information about wholesaling with Primrose Candle Co.",
+    "instagram": "https://www.instagram.com/primrosecandleco/",
+    "linkedin": ""
+  },
+  {
+    "brand": "Elevate Fly Fishing",
+    "domain": "elevateflyfishing.com",
+    "owner": "Trevor Sheehan",
+    "to": "trevor@elevateflyfishing.com",
+    "subject": "the flies filter in your shop",
+    "pitch": "I was looking through your online store and tapped the flies filter, since the site title mentions custom rods and flies. The page came back empty with a note that nothing matched, so I may be missing where the flies live now. Someone hoping to add a few patterns to a rod order could stop there. Want me to send a quick screenshot?",
+    "source_url": "https://elevateflyfishing.com/",
+    "source_quote": "email icon in the site header and footer links to mailto:trevor@elevateflyfishing.com (About page: Elevate Fly Fishing, led by seasoned guide Trevor Sheehan)",
+    "instagram": "",
+    "linkedin": ""
+  },
+  {
+    "brand": "Plays In Mud Pottery",
+    "domain": "playsinmud.com",
+    "owner": "Kelsey Schissel",
+    "to": "kelsey@playsinmud.com",
+    "subject": "the social icons in your footer",
+    "pitch": "I was looking at the social icons in your website footer and noticed two seem crossed. The Instagram icon opens your Pinterest, and the Pinterest icon opens the website builder's own account rather than yours. It's a small thing, but someone hoping to follow the studio could end up in the wrong place. Want me to send a quick screenshot?",
+    "source_url": "https://www.playsinmud.com/",
+    "source_quote": "Plays In Mud Pottery E: kelsey@playsinmud.com T: 828-225-4063 A: 735C Haywood Rd. Asheville, NC 28806",
+    "instagram": "https://www.instagram.com/playsinmud/",
+    "linkedin": ""
+  },
+  {
+    "brand": "Cryptid Dicecraft",
+    "domain": "cryptiddicecraft.com",
+    "owner": "Kira",
+    "to": "kira@cryptiddicecraft.com",
+    "subject": "a tiny typo on your homepage",
+    "pitch": "I was reading the intro on your homepage about you and Farrah and spotted a doubled word: it says you work to create create one of a kind CottageGore pieces. It's the first thing new visitors read about the studio, so it might be worth a quick fix. Your Raven Queen chonk is lovely, by the way. Want me to send a quick screenshot?",
+    "source_url": "https://cryptiddicecraft.com/pages/contact",
+    "source_quote": "Instagram and email (via this form or kira@cryptiddicecraft.com) will receive the quickest response.",
+    "instagram": "https://www.instagram.com/cryptid_dicecraft/",
+    "linkedin": ""
+  }
+]
