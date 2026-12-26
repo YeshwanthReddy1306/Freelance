@@ -1,0 +1,47 @@
+[
+  {
+    "brand": "Hearty Greetings",
+    "to": "laura@heartygreetings.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Heartell Press",
+    "to": "rachel@heartellpress.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Potter and Clay Studios",
+    "to": "makayla@potterandclaystudios.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Ann Hartley Studio",
+    "to": "ann@annhartleystudio.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  },
+  {
+    "brand": "Eryn Rosenbaum Studio",
+    "to": "eryn@erynrosenbaumstudio.com",
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "no 'who looks after the website?' question"
+    ]
+  }
+]

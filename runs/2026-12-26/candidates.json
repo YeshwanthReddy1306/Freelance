@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-26",
+  "queries": [
+    "small batch hot sauce founder",
+    "handmade leather goods small business",
+    "family-owned cold process soap",
+    "owner-operated micro roastery",
+    "independent jigsaw puzzle makers",
+    "woman-owned hand-poured candles",
+    "handmade kitchen knives small maker",
+    "small batch granola/jerky/honey husband and wife",
+    "handmade cutting boards family business",
+    "2026 local maker gift guides (Yankee, KPBS)",
+    "custom felt hat makers",
+    "letterpress studios greeting cards",
+    "handmade wooden bows bowyers",
+    "glassblowing studios",
+    "block print tea towels",
+    "handmade ceramic mug studios",
+    "hand bookbinding studios",
+    "handmade silver jewelry metalsmiths"
+  ],
+  "prospects": [
+    {
+      "brand": "Hearty Greetings",
+      "domain": "heartygreetings.com",
+      "category": "letterpress stationery",
+      "hero_product": "custom initial letterpress notecards",
+      "why_now": "Best Sellers row lists Art Deco: Custom Initial Letterpress Stationery twice with same name/price (https://heartygreetings.com/)",
+      "offer_fit": "A",
+      "tool_idea": "stationery style and ink picker with matching envelope add-ons",
+      "ad_angle": "100-year-old presses, hand-set type, Michigan studio",
+      "contact_pages": [
+        "https://heartygreetings.com/pages/contact"
+      ]
+    },
+    {
+      "brand": "Heartell Press",
+      "domain": "heartellpress.com",
+      "category": "woodblock cards and kitchen goods",
+      "hero_product": "letterpress cards and Generous Kitchen towels",
+      "why_now": "Shop > Wall Art > Generous Kitchen Art Prints is empty (https://heartellpress.com/collections/generous-kitchen-art-prints)",
+      "offer_fit": "A",
+      "tool_idea": "card bundle builder by occasion with matching print/towel",
+      "ad_angle": "cards born from a mother's cancer diagnosis; hand-carved woodblocks",
+      "contact_pages": [
+        "https://heartellpress.com/pages/contact"
+      ]
+    },
+    {
+      "brand": "Potter and Clay Studios",
+      "domain": "potterandclaystudios.com",
+      "category": "pottery",
+      "hero_product": "handmade mugs + online pottery course",
+      "why_now": "Shop page says store launching soon while banner says moved online (https://potterandclaystudios.com/shop/)",
+      "offer_fit": "A",
+      "tool_idea": "drop waitlist and mug picker",
+      "ad_angle": "Mississippi potter, small batch drops",
+      "contact_pages": [
+        "https://potterandclaystudios.com/"
+      ]
+    },
+    {
+      "brand": "Ann Hartley Studio",
+      "domain": "annhartleystudio.com",
+      "category": "jewelry",
+      "hero_product": "Orbit collection, martini studs",
+      "why_now": "Homepage typo 'When thee pieces are gone' (https://annhartleystudio.com/)",
+      "offer_fit": "A",
+      "tool_idea": "stud size and stone upgrade picker",
+      "ad_angle": "handmade since 1998, by one maker",
+      "contact_pages": [
+        "https://annhartleystudio.com/policies/contact-information"
+      ]
+    },
+    {
+      "brand": "Eryn Rosenbaum Studio",
+      "domain": "erynrosenbaumstudio.com",
+      "category": "art jewelry",
+      "hero_product": "dendritic agate necklaces",
+      "why_now": "Homepage featured row includes '3 of 3 Reserved for Mary J' listing (https://www.erynrosenbaumstudio.com/)",
+      "offer_fit": "A",
+      "tool_idea": "stone + chain length configurator with extender add-on",
+      "ad_angle": "one-of-a-kind stones, keum-boo gold",
+      "contact_pages": [
+        "https://www.erynrosenbaumstudio.com/pages/contact-us"
+      ]
+    }
+  ]
+}
